@@ -107,7 +107,7 @@
 
 <section>
   <h2>How This Works</h2>
-  <p>We know that reaching out for help isn't always easy. This form allows students and their families to formally request assistance from Africa Dynamite Organisation — whether for school fees, enrollment support, learning materials, tutoring, or another need. Our team reviews every submission personally.</p>
+  <p>We know that reaching out for help isn't always easy. This form allows students and their families to formally request assistance from Africa Dynamite Organisation — whether for school fees, enrollment support, learning materials, tutoring, or another need. ADO will review submitted requests as capacity allows. Assistance is not guaranteed.</p>
 
   <div class="info-strip">
     <div class="info-card">
@@ -118,7 +118,7 @@
     <div class="info-card">
       <span class="icon">👀</span>
       <h3>We Review It</h3>
-      <p>Our team reviews every request and verifies the details.</p>
+      <p>ADO will review submitted requests as capacity allows. We may contact applicants for further information, but assistance cannot be guaranteed.</p>
     </div>
     <div class="info-card">
       <span class="icon">📞</span>
@@ -132,7 +132,7 @@
   </div>
 
   <div class="privacy-note">
-    <p><strong>Your privacy matters:</strong> Any photo or personal information you share is used only by our team to verify and process your request. It will never be shared publicly or with third parties without the guardian's written permission.</p>
+    <p><strong>Your privacy matters:</strong> Information submitted through this form may be accessed by authorised ADO team members and processed by Google Forms. ADO will not publish a child's identifying information or image without appropriate guardian consent.</p>
   </div>
 
   <div class="privacy-note" role="note" aria-label="Important privacy information">
@@ -151,7 +151,7 @@
   <div class="footer-content">
     <div class="footer-section">
       <h3>Africa Dynamite Organisation</h3>
-      <p>A community-driven non-profit initiative working to ensure every African child has access to quality education. Pursuing formal registration in 2025.</p>
+      <p>A community-driven initiative working to ensure every African child has access to quality education. ADO is currently an initiative and is not a registered charity.</p>
       <div class="social-links">
         <a href="https://facebook.com/africadynamiteorganisation" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
         <a href="https://twitter.com/africadynamite" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
@@ -177,34 +177,19 @@
     </div>
     <div class="footer-section">
       <h3>Support Our Mission</h3>
-      <p>Your contribution helps provide education, supplies, and hope to children across Africa.</p>
+      <p>Your contribution can help ADO develop education support activities, subject to confirmed needs and available resources.</p>
       <a href="support.html" style="display:inline-block;margin-top:12px;padding:11px 22px;background:#ffc107;color:#000;border-radius:8px;font-weight:700">❤️ Support Now</a>
     </div>
   </div>
   <div class="footer-bottom">
-    <p>© 2025 Africa Dynamite Organisation (ADO). All rights reserved. | Community-driven initiative working toward formal registration.</p>
+    <p>© 2025 Africa Dynamite Organisation (ADO). All rights reserved. | community-driven initiative; not currently a registered charity.</p>
     <p style="margin-top:8px"><a href="privacy.html">Privacy Policy</a> &nbsp;|&nbsp; <a href="contact.html">Contact</a> &nbsp;|&nbsp; <a href="faq.html">FAQ</a></p>
   </div>
 </footer>
 
-<div class="sticky-support">
-  <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
-    <input type="hidden" name="cmd" value="_xclick">
-    <input type="hidden" name="business" value="africadynamite1@gmail.com">
-    <input type="hidden" name="item_name" value="Donation to Africa Dynamite Organisation">
-    <label class="donation-amount-label" for="ado-assistance-donation-amount">Donation amount (USD)</label><input id="ado-assistance-donation-amount" type="number" name="amount" min="1" step="0.01" value="10.00" required inputmode="decimal">
-    <input type="hidden" name="currency_code" value="USD">
-    <input type="hidden" name="no_shipping" value="1">
-    <input type="hidden" name="no_note" value="1">
-    <input type="hidden" name="return" value="https://africadynamite.org/thank-you.html">
-    <input type="hidden" name="cancel_return" value="https://africadynamite.org/support.html">
-    <button type="submit">❤️ Support ADO</button>
-  </form>
-</div>
+<div class="sticky-support"><a href="support.html" class="support-btn">❤️ Support ADO</a></div>
 <script>
-  document.getElementById('hamburgerBtn').addEventListener('click', function() {
-    document.getElementById('mainNav').classList.toggle('open');
-  });
+  (function(){var b=document.getElementById('hamburgerBtn'),m=document.getElementById('mainNav');if(!b||!m)return;b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',String(o));b.setAttribute('aria-label',o?'Close menu':'Open menu');});m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('open');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Open menu');}});})();
 </script>
 </body>
 </html>
