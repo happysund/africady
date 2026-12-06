@@ -13,56 +13,56 @@
   <style>
     *{margin:0;padding:0;box-sizing:border-box}
     body{font-family:'Poppins',Arial,Helvetica,sans-serif;color:#2c3e50;line-height:1.7;overflow-x:hidden}
-    header{background:linear-gradient(135deg,#0f5132 0%,#1a7a4f 100%);color:#fff;padding:14px 40px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 15px rgba(0,0,0,0.1);position:sticky;top:0;z-index:1000}
+    header{background:linear-gradient(135deg,#2E7D32 0%,#1B5E20 100%);color:#fff;padding:14px 40px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 15px rgba(0,0,0,0.1);position:sticky;top:0;z-index:1000}
     .logo-wrapper{display:flex;align-items:center;gap:12px;text-decoration:none}
     .logo-wrapper img{height:50px;width:50px;object-fit:contain;border-radius:6px;background:#fff;padding:3px}
     .logo-text{font-weight:700;font-size:1.2rem;color:#fff;line-height:1.2}
-    .logo-text span{display:block;font-size:0.72rem;font-weight:400;color:#ffc107;letter-spacing:.8px;text-transform:uppercase}
+    .logo-text span{display:block;font-size:0.72rem;font-weight:400;color:#FFD700;letter-spacing:.8px;text-transform:uppercase}
     nav{display:flex;align-items:center;gap:4px}
     nav a{color:#fff;padding:9px 13px;text-decoration:none;font-weight:500;font-size:.88rem;border-radius:6px;transition:all .3s}
     nav a:hover{background:rgba(255,255,255,.15);transform:translateY(-2px)}
-    nav a.support-btn{background:#ffc107;color:#000;font-weight:700;margin-left:8px;box-shadow:0 4px 12px rgba(255,193,7,.3)}
-    nav a.support-btn:hover{background:#ffb300;transform:translateY(-2px)}
+    nav a.support-btn{background:#FFD700;color:#000;font-weight:700;margin-left:8px;box-shadow:0 4px 12px rgba(255,193,7,.3)}
+    nav a.support-btn:hover{background:#E6B800;transform:translateY(-2px)}
     .hamburger{display:none;background:none;border:none;cursor:pointer;padding:5px}
     .hamburger span{display:block;width:24px;height:2px;background:#fff;margin:5px 0;border-radius:2px;transition:all .3s}
-    .page-header{background:linear-gradient(135deg,#0f5132 0%,#1a7a4f 100%);color:#fff;text-align:center;padding:80px 40px}
+    .page-header{background:linear-gradient(135deg,#2E7D32 0%,#1B5E20 100%);color:#fff;text-align:center;padding:80px 40px}
     .page-header h1{font-size:3rem;margin-bottom:15px;font-weight:700}
     .page-header p{font-size:1.2rem;max-width:700px;margin:0 auto}
     .faq-container{max-width:900px;margin:80px auto;padding:0 40px}
     .faq-intro{text-align:center;margin-bottom:60px}
-    .faq-intro h2{color:#0f5132;font-size:2rem;margin-bottom:15px}
+    .faq-intro h2{color:#2E7D32;font-size:2rem;margin-bottom:15px}
     .faq-intro p{color:#666;font-size:1.1rem}
     .faq-categories{display:grid;gap:50px}
-    .faq-category h3{color:#0f5132;font-size:1.8rem;margin-bottom:30px;padding-bottom:15px;border-bottom:3px solid #ffc107}
-    .faq-item{background:#f8f9fa;padding:25px 30px;border-radius:10px;margin-bottom:20px;border-left:4px solid #0f5132;cursor:pointer;transition:all 0.3s ease}
+    .faq-category h3{color:#2E7D32;font-size:1.8rem;margin-bottom:30px;padding-bottom:15px;border-bottom:3px solid #FFD700}
+    .faq-item{background:#f8f9fa;padding:25px 30px;border-radius:10px;margin-bottom:20px;border-left:4px solid #2E7D32;cursor:pointer;transition:all 0.3s ease}
     .faq-item:hover{background:#fff;box-shadow:0 5px 20px rgba(0,0,0,0.1);transform:translateX(5px)}
-    .faq-question{display:flex;justify-content:space-between;align-items:center;font-weight:600;color:#0f5132;font-size:1.2rem}
-    .faq-question i{color:#ffc107;font-size:1.3rem;transition:transform 0.3s ease}
+    .faq-question{display:flex;justify-content:space-between;align-items:center;font-weight:600;color:#2E7D32;font-size:1.2rem}
+    .faq-question i{color:#FFD700;font-size:1.3rem;transition:transform 0.3s ease}
     .faq-answer{max-height:0;overflow:hidden;transition:max-height 0.3s ease;color:#555;font-size:1.05rem;line-height:1.8;padding-top:0}
     .faq-answer.active{max-height:500px;padding-top:20px}
     .faq-item.active .faq-question i{transform:rotate(180deg)}
-    .faq-cta{background:linear-gradient(135deg,#0f5132 0%,#1a7a4f 100%);color:#fff;text-align:center;padding:70px 40px;margin-top:80px}
+    .faq-cta{background:linear-gradient(135deg,#2E7D32 0%,#1B5E20 100%);color:#fff;text-align:center;padding:70px 40px;margin-top:80px}
     .faq-cta h2{color:#fff;font-size:2.3rem;margin-bottom:20px}
     .faq-cta p{font-size:1.2rem;margin-bottom:30px;max-width:600px;margin-left:auto;margin-right:auto}
     .faq-cta-buttons{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
-    .faq-cta a{display:inline-block;padding:16px 35px;background:#ffc107;color:#000;font-weight:600;text-decoration:none;border-radius:8px;transition:all 0.3s ease;box-shadow:0 6px 20px rgba(255,193,7,0.3)}
-    .faq-cta a:hover{background:#ffb300;transform:translateY(-3px)}
+    .faq-cta a{display:inline-block;padding:16px 35px;background:#FFD700;color:#000;font-weight:600;text-decoration:none;border-radius:8px;transition:all 0.3s ease;box-shadow:0 6px 20px rgba(255,193,7,0.3)}
+    .faq-cta a:hover{background:#E6B800;transform:translateY(-3px)}
     .faq-cta a.secondary{background:transparent;border:2px solid #fff;color:#fff;box-shadow:none}
-    .faq-cta a.secondary:hover{background:#fff;color:#0f5132}
+    .faq-cta a.secondary:hover{background:#fff;color:#2E7D32}
     footer{background:#111;color:#ccc;padding:60px 40px 30px}
     .footer-content{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:38px;max-width:1200px;margin:0 auto 40px}
-    .footer-section h3{color:#ffc107;margin-bottom:16px;font-size:1.1rem}
+    .footer-section h3{color:#FFD700;margin-bottom:16px;font-size:1.1rem}
     .footer-section p{font-size:.88rem;line-height:1.8;margin-bottom:10px}
     .footer-section a{color:#ccc;text-decoration:none;display:block;margin-bottom:7px;font-size:.88rem;transition:color .3s}
-    .footer-section a:hover{color:#ffc107}
+    .footer-section a:hover{color:#FFD700}
     .social-links{display:flex;gap:10px;margin-top:16px}
     .social-links a{width:36px;height:36px;background:#222;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;transition:all .3s;font-size:.85rem}
-    .social-links a:hover{background:#ffc107;color:#000;transform:translateY(-3px)}
+    .social-links a:hover{background:#FFD700;color:#000;transform:translateY(-3px)}
     .footer-bottom{text-align:center;padding-top:26px;border-top:1px solid #222;color:#777;font-size:.82rem}
     .footer-bottom a{color:#aaa;text-decoration:none}
-    .footer-bottom a:hover{color:#ffc107}
+    .footer-bottom a:hover{color:#FFD700}
     .sticky-support{position:fixed;right:25px;bottom:25px;z-index:9999}
-    .sticky-support button{background:linear-gradient(135deg,#ffc107,#ffb300);color:#000;border:none;padding:14px 22px;font-size:.95rem;font-weight:700;border-radius:50px;cursor:pointer;box-shadow:0 8px 20px rgba(255,193,7,.4);transition:all .3s;font-family:'Poppins',sans-serif}
+    .sticky-support button{background:linear-gradient(135deg,#FFD700,#E6B800);color:#000;border:none;padding:14px 22px;font-size:.95rem;font-weight:700;border-radius:50px;cursor:pointer;box-shadow:0 8px 20px rgba(255,193,7,.4);transition:all .3s;font-family:'Poppins',sans-serif}
     .sticky-support button:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(255,193,7,.5)}
     .sticky-whatsapp{position:fixed;left:25px;bottom:25px;z-index:9999}
     .sticky-whatsapp a{display:flex;align-items:center;justify-content:center;width:54px;height:54px;background:#25D366;color:#fff;border-radius:50%;font-size:1.7rem;box-shadow:0 8px 20px rgba(37,211,102,.4);transition:all .3s;text-decoration:none}
@@ -142,7 +142,7 @@
       </div>
       <div class="faq-item">
         <div class="faq-question">Can I donate in currencies other than USD? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">Our PayPal system accepts USD donations, and PayPal automatically converts many major currencies. If you prefer to donate via bank transfer in another currency, please contact us at <a href="mailto:info@africadynamite.org" style="color:#0f5132;font-weight:600">info@africadynamite.org</a> and we'll arrange an alternative method.</div>
+        <div class="faq-answer">Our PayPal system accepts USD donations, and PayPal automatically converts many major currencies. If you prefer to donate via bank transfer in another currency, please contact us at <a href="mailto:info@africadynamite.org" style="color:#2E7D32;font-weight:600">info@africadynamite.org</a> and we'll arrange an alternative method.</div>
       </div>
       <div class="faq-item">
         <div class="faq-question">Can I set up a monthly recurring donation? <i class="fas fa-chevron-down"></i></div>
@@ -178,11 +178,11 @@
       <h3><i class="fas fa-users"></i> Getting Involved</h3>
       <div class="faq-item">
         <div class="faq-question">Can I volunteer with ADO? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">Absolutely! We welcome volunteers with various skills — from teaching and program coordination to marketing, fundraising, and web design. Both on-ground volunteers in Africa and remote volunteers from the diaspora are needed. Visit our <a href="get-involved.html" style="color:#0f5132;font-weight:600">Get Involved page</a> to learn more.</div>
+        <div class="faq-answer">Absolutely! We welcome volunteers with various skills — from teaching and program coordination to marketing, fundraising, and web design. Both on-ground volunteers in Africa and remote volunteers from the diaspora are needed. Visit our <a href="get-involved.html" style="color:#2E7D32;font-weight:600">Get Involved page</a> to learn more.</div>
       </div>
       <div class="faq-item">
         <div class="faq-question">How can my school or organization partner with ADO? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">We're always looking for partnerships with schools, community organizations, businesses, and faith groups. Partnerships can include fundraising drives, book donations, volunteer programs, or awareness campaigns. Contact us at <a href="mailto:info@africadynamite.org" style="color:#0f5132;font-weight:600">info@africadynamite.org</a> to discuss partnership opportunities.</div>
+        <div class="faq-answer">We're always looking for partnerships with schools, community organizations, businesses, and faith groups. Partnerships can include fundraising drives, book donations, volunteer programs, or awareness campaigns. Contact us at <a href="mailto:info@africadynamite.org" style="color:#2E7D32;font-weight:600">info@africadynamite.org</a> to discuss partnership opportunities.</div>
       </div>
       <div class="faq-item">
         <div class="faq-question">Can I donate books or supplies instead of money? <i class="fas fa-chevron-down"></i></div>
@@ -194,7 +194,7 @@
       <h3><i class="fas fa-envelope"></i> Contact & Communication</h3>
       <div class="faq-item">
         <div class="faq-question">How can I contact ADO? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">You can reach us via email at <a href="mailto:info@africadynamite.org" style="color:#0f5132;font-weight:600">info@africadynamite.org</a> . You can also use the contact form on our Contact page.</div>
+        <div class="faq-answer">You can reach us via email at <a href="mailto:info@africadynamite.org" style="color:#2E7D32;font-weight:600">info@africadynamite.org</a> . You can also use the contact form on our Contact page.</div>
       </div>
       <div class="faq-item">
         <div class="faq-question">How often will I receive updates about my donation? <i class="fas fa-chevron-down"></i></div>
@@ -202,7 +202,7 @@
       </div>
       <div class="faq-item">
         <div class="faq-question">How do I update my contact information or donation preferences? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">Please email us at <a href="mailto:info@africadynamite.org" style="color:#0f5132;font-weight:600">info@africadynamite.org</a> with your updated information.</div>
+        <div class="faq-answer">Please email us at <a href="mailto:info@africadynamite.org" style="color:#2E7D32;font-weight:600">info@africadynamite.org</a> with your updated information.</div>
       </div>
     </div>
 
@@ -248,7 +248,7 @@
     <div class="footer-section">
       <h3>Support Our Mission</h3>
       <p>Your contribution can help ADO develop education support activities, subject to confirmed needs and available resources.</p>
-      <a href="support.html" style="display:inline-block;margin-top:12px;padding:11px 22px;background:#ffc107;color:#000;border-radius:8px;font-weight:700">❤️ Support Now</a>
+      <a href="support.html" style="display:inline-block;margin-top:12px;padding:11px 22px;background:#FFD700;color:#000;border-radius:8px;font-weight:700">❤️ Support Now</a>
     </div>
   </div>
   <div class="footer-bottom">
