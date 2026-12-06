@@ -53,7 +53,7 @@
     <img src="Image/logo.png" alt="ADO Logo">
     <div class="logo-text">AFRICA DYNAMITE ORGANISATION<span>Igniting Minds, Transforming Africa</span></div>
   </a>
-  <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" type="button" aria-label="Open menu" aria-controls="mainNav" aria-expanded="false"><span></span><span></span><span></span></button>
+  <button class="hamburger" id="hamburgerBtn" type="button" aria-label="Open menu" aria-controls="mainNav" aria-expanded="false"><span></span><span></span><span></span></button>
   <nav id="mainNav">
     <a href="index.html">Home</a>
     <a href="about.html">About Us</a>
@@ -106,9 +106,30 @@
 </footer>
 
 <script>
-  document.getElementById('hamburgerBtn').addEventListener('click', function() {
-    document.getElementById('mainNav').classList.toggle('open');
-  });
+  (function () {
+    var menuButton = document.getElementById('hamburgerBtn');
+    var mainNav = document.getElementById('mainNav');
+    if (!menuButton || !mainNav) return;
+    menuButton.addEventListener('click', function () {
+      var isOpen = mainNav.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+    });
+    mainNav.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        mainNav.classList.remove('open');
+        menuButton.setAttribute('aria-expanded', 'false');
+        menuButton.setAttribute('aria-label', 'Open menu');
+      });
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') {
+        mainNav.classList.remove('open');
+        menuButton.setAttribute('aria-expanded', 'false');
+        menuButton.setAttribute('aria-label', 'Open menu');
+      }
+    });
+  }());
 </script>
 </body>
 </html>
