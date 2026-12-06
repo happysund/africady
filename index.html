@@ -167,7 +167,7 @@
       <span>Igniting Minds, Transforming Africa</span>
     </div>
   </a>
-  <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+  <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" type="button" aria-label="Open menu" aria-controls="mainNav" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
   <nav id="mainNav">
@@ -303,9 +303,23 @@
   </form>
 </div>
 <script>
-  document.getElementById('hamburgerBtn').addEventListener('click', function() {
-    document.getElementById('mainNav').classList.toggle('open');
-  });
+  (function () {
+    var button = document.getElementById('hamburgerBtn');
+    var menu = document.getElementById('mainNav');
+    if (!button || !menu) return;
+    button.addEventListener('click', function () {
+      var isOpen = menu.classList.toggle('open');
+      button.setAttribute('aria-expanded', String(isOpen));
+      button.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+    });
+    menu.addEventListener('click', function (event) {
+      if (event.target.closest('a')) {
+        menu.classList.remove('open');
+        button.setAttribute('aria-expanded', 'false');
+        button.setAttribute('aria-label', 'Open menu');
+      }
+    });
+  })();
 
   function animateCounter(el) {
     var target = parseInt(el.getAttribute('data-target'));
