@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://africadynamite.org/sitemap.xml
+Sitemap: https://africadynamite.com/sitemap.xml
