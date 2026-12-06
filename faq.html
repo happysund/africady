@@ -272,7 +272,7 @@
   </form>
 </div>
 <script>
-  (function(){var b=document.getElementById('hamburgerBtn'),m=document.getElementById('mainNav');if(!b||!m)return;b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',String(o));b.setAttribute('aria-label',o?'Close menu':'Open menu');});m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('open');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Open menu');}});})();
+  (function(){var b=document.getElementById('hamburgerBtn'),m=document.getElementById('mainNav');if(!b||!m)return;function close(){m.classList.remove('open');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Open menu');}b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',String(o));b.setAttribute('aria-label',o?'Close menu':'Open menu');});m.addEventListener('click',function(e){if(e.target.closest('a'))close();});document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
   document.querySelectorAll('.faq-item').forEach(function(item) {
     item.addEventListener('click', function() {
       var answer = this.querySelector('.faq-answer');
