@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <title>Frequently Asked Questions | Africa Dynamite Organisation</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Get answers to common questions about Africa Dynamite Organisation's programs, donations, and impact." />
+  <meta name="description" content="Find answers about ADO’s education mission, support contribution process, privacy, safeguarding and current registration status." />
   <link rel="icon" type="image/png" href="Image/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,63 +13,76 @@
   <style>
     *{margin:0;padding:0;box-sizing:border-box}
     body{font-family:'Poppins',Arial,Helvetica,sans-serif;color:#2c3e50;line-height:1.7;overflow-x:hidden}
-    header{background:linear-gradient(135deg,#0f5132 0%,#1a7a4f 100%);color:#fff;padding:14px 40px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 15px rgba(0,0,0,0.1);position:sticky;top:0;z-index:1000}
+    header{background:linear-gradient(135deg,#2E7D32 0%,#1B5E20 100%);color:#fff;padding:14px 40px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 15px rgba(0,0,0,0.1);position:sticky;top:0;z-index:1000}
     .logo-wrapper{display:flex;align-items:center;gap:12px;text-decoration:none}
     .logo-wrapper img{height:50px;width:50px;object-fit:contain;border-radius:6px;background:#fff;padding:3px}
     .logo-text{font-weight:700;font-size:1.2rem;color:#fff;line-height:1.2}
-    .logo-text span{display:block;font-size:0.72rem;font-weight:400;color:#ffc107;letter-spacing:.8px;text-transform:uppercase}
+    .logo-text span{display:block;font-size:0.72rem;font-weight:400;color:#FFD700;letter-spacing:.8px;text-transform:uppercase}
     nav{display:flex;align-items:center;gap:4px}
     nav a{color:#fff;padding:9px 13px;text-decoration:none;font-weight:500;font-size:.88rem;border-radius:6px;transition:all .3s}
     nav a:hover{background:rgba(255,255,255,.15);transform:translateY(-2px)}
-    nav a.support-btn{background:#ffc107;color:#000;font-weight:700;margin-left:8px;box-shadow:0 4px 12px rgba(255,193,7,.3)}
-    nav a.support-btn:hover{background:#ffb300;transform:translateY(-2px)}
+    nav a.support-btn{background:#FFD700;color:#000;font-weight:700;margin-left:8px;box-shadow:0 4px 12px rgba(255,193,7,.3)}
+    nav a.support-btn:hover{background:#E6B800;transform:translateY(-2px)}
     .hamburger{display:none;background:none;border:none;cursor:pointer;padding:5px}
     .hamburger span{display:block;width:24px;height:2px;background:#fff;margin:5px 0;border-radius:2px;transition:all .3s}
-    .page-header{background:linear-gradient(135deg,#0f5132 0%,#1a7a4f 100%);color:#fff;text-align:center;padding:80px 40px}
+    .page-header{background:linear-gradient(135deg,#2E7D32 0%,#1B5E20 100%);color:#fff;text-align:center;padding:80px 40px}
     .page-header h1{font-size:3rem;margin-bottom:15px;font-weight:700}
     .page-header p{font-size:1.2rem;max-width:700px;margin:0 auto}
     .faq-container{max-width:900px;margin:80px auto;padding:0 40px}
     .faq-intro{text-align:center;margin-bottom:60px}
-    .faq-intro h2{color:#0f5132;font-size:2rem;margin-bottom:15px}
+    .faq-intro h2{color:#2E7D32;font-size:2rem;margin-bottom:15px}
     .faq-intro p{color:#666;font-size:1.1rem}
     .faq-categories{display:grid;gap:50px}
-    .faq-category h3{color:#0f5132;font-size:1.8rem;margin-bottom:30px;padding-bottom:15px;border-bottom:3px solid #ffc107}
-    .faq-item{background:#f8f9fa;padding:25px 30px;border-radius:10px;margin-bottom:20px;border-left:4px solid #0f5132;cursor:pointer;transition:all 0.3s ease}
+    .faq-category h3{color:#2E7D32;font-size:1.8rem;margin-bottom:30px;padding-bottom:15px;border-bottom:3px solid #FFD700}
+    .faq-item{background:#f8f9fa;padding:25px 30px;border-radius:10px;margin-bottom:20px;border-left:4px solid #2E7D32;cursor:pointer;transition:all 0.3s ease}
     .faq-item:hover{background:#fff;box-shadow:0 5px 20px rgba(0,0,0,0.1);transform:translateX(5px)}
-    .faq-question{display:flex;justify-content:space-between;align-items:center;font-weight:600;color:#0f5132;font-size:1.2rem}
-    .faq-question i{color:#ffc107;font-size:1.3rem;transition:transform 0.3s ease}
+    .faq-question{display:flex;justify-content:space-between;align-items:center;font-weight:600;color:#2E7D32;font-size:1.2rem}
+    .faq-question i{color:#FFD700;font-size:1.3rem;transition:transform 0.3s ease}
     .faq-answer{max-height:0;overflow:hidden;transition:max-height 0.3s ease;color:#555;font-size:1.05rem;line-height:1.8;padding-top:0}
     .faq-answer.active{max-height:500px;padding-top:20px}
     .faq-item.active .faq-question i{transform:rotate(180deg)}
-    .faq-cta{background:linear-gradient(135deg,#0f5132 0%,#1a7a4f 100%);color:#fff;text-align:center;padding:70px 40px;margin-top:80px}
+    .faq-cta{background:linear-gradient(135deg,#2E7D32 0%,#1B5E20 100%);color:#fff;text-align:center;padding:70px 40px;margin-top:80px}
     .faq-cta h2{color:#fff;font-size:2.3rem;margin-bottom:20px}
     .faq-cta p{font-size:1.2rem;margin-bottom:30px;max-width:600px;margin-left:auto;margin-right:auto}
     .faq-cta-buttons{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
-    .faq-cta a{display:inline-block;padding:16px 35px;background:#ffc107;color:#000;font-weight:600;text-decoration:none;border-radius:8px;transition:all 0.3s ease;box-shadow:0 6px 20px rgba(255,193,7,0.3)}
-    .faq-cta a:hover{background:#ffb300;transform:translateY(-3px)}
+    .faq-cta a{display:inline-block;padding:16px 35px;background:#FFD700;color:#000;font-weight:600;text-decoration:none;border-radius:8px;transition:all 0.3s ease;box-shadow:0 6px 20px rgba(255,193,7,0.3)}
+    .faq-cta a:hover{background:#E6B800;transform:translateY(-3px)}
     .faq-cta a.secondary{background:transparent;border:2px solid #fff;color:#fff;box-shadow:none}
-    .faq-cta a.secondary:hover{background:#fff;color:#0f5132}
+    .faq-cta a.secondary:hover{background:#fff;color:#2E7D32}
     footer{background:#111;color:#ccc;padding:60px 40px 30px}
     .footer-content{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:38px;max-width:1200px;margin:0 auto 40px}
-    .footer-section h3{color:#ffc107;margin-bottom:16px;font-size:1.1rem}
+    .footer-section h3{color:#FFD700;margin-bottom:16px;font-size:1.1rem}
     .footer-section p{font-size:.88rem;line-height:1.8;margin-bottom:10px}
     .footer-section a{color:#ccc;text-decoration:none;display:block;margin-bottom:7px;font-size:.88rem;transition:color .3s}
-    .footer-section a:hover{color:#ffc107}
+    .footer-section a:hover{color:#FFD700}
     .social-links{display:flex;gap:10px;margin-top:16px}
     .social-links a{width:36px;height:36px;background:#222;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;transition:all .3s;font-size:.85rem}
-    .social-links a:hover{background:#ffc107;color:#000;transform:translateY(-3px)}
+    .social-links a:hover{background:#FFD700;color:#000;transform:translateY(-3px)}
     .footer-bottom{text-align:center;padding-top:26px;border-top:1px solid #222;color:#777;font-size:.82rem}
     .footer-bottom a{color:#aaa;text-decoration:none}
-    .footer-bottom a:hover{color:#ffc107}
+    .footer-bottom a:hover{color:#FFD700}
     .sticky-support{position:fixed;right:25px;bottom:25px;z-index:9999}
-    .sticky-support button{background:linear-gradient(135deg,#ffc107,#ffb300);color:#000;border:none;padding:14px 22px;font-size:.95rem;font-weight:700;border-radius:50px;cursor:pointer;box-shadow:0 8px 20px rgba(255,193,7,.4);transition:all .3s;font-family:'Poppins',sans-serif}
+    .sticky-support button{background:linear-gradient(135deg,#FFD700,#E6B800);color:#000;border:none;padding:14px 22px;font-size:.95rem;font-weight:700;border-radius:50px;cursor:pointer;box-shadow:0 8px 20px rgba(255,193,7,.4);transition:all .3s;font-family:'Poppins',sans-serif}
     .sticky-support button:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(255,193,7,.5)}
     .sticky-whatsapp{position:fixed;left:25px;bottom:25px;z-index:9999}
     .sticky-whatsapp a{display:flex;align-items:center;justify-content:center;width:54px;height:54px;background:#25D366;color:#fff;border-radius:50%;font-size:1.7rem;box-shadow:0 8px 20px rgba(37,211,102,.4);transition:all .3s;text-decoration:none}
     .sticky-whatsapp a:hover{background:#128C7E;transform:translateY(-3px)}
-    @media(max-width:900px){nav{display:none}nav.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#0a3d21;padding:15px 20px;gap:5px;box-shadow:0 10px 20px rgba(0,0,0,.3)}nav.open a{padding:12px 16px}nav.open a.support-btn{margin-left:0;margin-top:5px}.hamburger{display:block}header{position:relative;padding:14px 20px}}
+    @media(max-width:900px){nav{display:none}nav.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#1B5E20;padding:15px 20px;gap:5px;box-shadow:0 10px 20px rgba(0,0,0,.3)}nav.open a{padding:12px 16px}nav.open a.support-btn{margin-left:0;margin-top:5px}.hamburger{display:block}header{position:relative;padding:14px 20px}}
     @media(max-width:768px){.page-header{padding:60px 20px}.page-header h1{font-size:2rem}.faq-container{padding:0 20px;margin:60px auto}.faq-question{font-size:1.05rem}.faq-cta{padding:60px 20px}.faq-cta h2{font-size:1.8rem}.faq-cta-buttons{flex-direction:column;align-items:center}.faq-cta a{width:100%;max-width:300px;text-align:center}.footer-content{grid-template-columns:1fr;gap:26px}}
   </style>
+
+<link rel="canonical" href="https://africadynamite.com/faq.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Africa Dynamite Organisation">
+<meta property="og:url" content="https://africadynamite.com/faq.html">
+<meta property="og:title" content="Frequently Asked Questions | Africa Dynamite Organisation">
+<meta property="og:description" content="Find answers about ADO’s education mission, support contribution process, privacy, safeguarding and current registration status.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="professional.css">
+  <meta property="og:image" content="https://africadynamite.com/Image/logo.png">
+  <meta name="twitter:title" content="Frequently Asked Questions | Africa Dynamite Organisation">
+  <meta name="twitter:description" content="Find answers about ADO’s education mission, support contribution process, privacy, safeguarding and current registration status.">
+  <meta name="twitter:image" content="https://africadynamite.com/Image/logo.png">
 </head>
 <body>
 
@@ -78,22 +91,25 @@
     <img src="Image/logo.png" alt="ADO Logo">
     <div class="logo-text">AFRICA DYNAMITE ORGANISATION<span>Igniting Minds, Transforming Africa</span></div>
   </a>
-  <button class="hamburger" id="hamburgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+  <button class="hamburger" id="hamburgerBtn" type="button" aria-label="Open menu" aria-controls="mainNav" aria-expanded="false"><span></span><span></span><span></span></button>
   <nav id="mainNav">
     <a href="index.html">Home</a>
-    <a href="about.html">About Us</a>
-    <a href="what-we-do.html">What We Do</a>
-    <a href="children.html">Children</a>
+    <a href="about.html">About</a>
+    <a href="what-we-do.html">Our Work</a>
+    <a href="team.html">Our Team</a>
+    <a href="partnerships.html">Partners</a>
+    <a href="resources.html">Resources</a>
+    <a href="transparency.html">Transparency</a>
+    <a href="policies.html">Policies</a>
     <a href="get-involved.html">Get Involved</a>
-    <a href="faq.html">FAQ</a>
-    <a href="contact.html">Contact</a>
+    <a href="request-assistance.html" class="assist-btn">Request Support</a>
     <a href="support.html" class="support-btn">❤️ Support</a>
   </nav>
 </header>
 
 <section class="page-header">
   <h1>Frequently Asked Questions</h1>
-  <p>Find answers to common questions about ADO, our programs, and how you can make a difference</p>
+  <p>Find answers to common questions about ADO, its education priorities, support options and current status</p>
 </section>
 
 <div class="faq-container">
@@ -108,47 +124,47 @@
       <h3><i class="fas fa-info-circle"></i> About ADO</h3>
       <div class="faq-item">
         <div class="faq-question">What is Africa Dynamite Organisation? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">Africa Dynamite Organisation (ADO) is a community-driven non-profit initiative founded in 2025 by a team of committed individuals working across Africa and the African diaspora. We focus on providing quality education, safety, and opportunities to children across Africa who face barriers like poverty, conflict, and lack of infrastructure.</div>
+        <div class="faq-answer">Africa Dynamite Organisation (ADO) is a community-driven initiative founded in 2025 by a team of committed individuals working across Africa and the African diaspora. We focus on providing quality education, safety, and opportunities to children across Africa who face barriers like poverty, conflict, and lack of infrastructure.</div>
       </div>
       <div class="faq-item">
         <div class="faq-question">Is ADO a registered charity? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">ADO is currently operating as a community initiative and actively working toward formal registration as a recognized non-profit organization. Throughout this process, we maintain full transparency in our operations and follow ethical practices in all our activities. All donations are tracked and documented.</div>
+        <div class="faq-answer">ADO is currently operating as an initiative group and is not yet formally registered as a charity or nonprofit organisation. We communicate our status clearly. ADO aims to maintain accurate records of contributions and related expenditure as activities develop.</div>
       </div>
       <div class="faq-item">
         <div class="faq-question">Where does ADO operate? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">We currently operate across multiple African countries including Nigeria, Kenya, Somalia, Malawi, Niger, and Tanzania, partnering with local schools and communities. Our team includes members working both on the ground in Africa and in the diaspora.</div>
+        <div class="faq-answer">ADO has a pan-African education mission and a team connected to Africa and the diaspora. Our active work in each country depends on local partnerships, resources, and safeguarding capacity; we do not claim active programmes in every African country.</div>
       </div>
     </div>
 
     <div class="faq-category">
-      <h3><i class="fas fa-hand-holding-heart"></i> Donations & Funding</h3>
+      <h3><i class="fas fa-hand-holding-heart"></i> Voluntary Support & Funding</h3>
       <div class="faq-item">
-        <div class="faq-question">How do I know my donation is being used effectively? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">Transparency is central to our mission. All donations are tracked using secure systems, and we maintain detailed records of every contribution. Donors receive regular updates via email showing exactly how their money is being used, including photos, stories, and impact metrics.</div>
+        <div class="faq-question">How will ADO account for voluntary support? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer">Transparency is central to our mission. We aim to keep clear records of contributions and programme-related spending, and to share verified updates as activities develop. We will not publish identifiable information about children without appropriate safeguards and consent.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-question">What percentage of my donation goes directly to programs? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">As a community-driven initiative, we operate with minimal overhead. Approximately 85–90% of donations go directly to program activities (educational materials, school supplies, scholarships). The remaining 10–15% covers essential operational costs like payment processing and program coordination.</div>
+        <div class="faq-question">What percentage of support goes directly to programmes? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer">We do not publish a fixed programme-to-overhead percentage at this stage. Contributions are recorded and their use should be communicated transparently as activities and costs are confirmed.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-question">Can I donate in currencies other than USD? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">Our PayPal system accepts USD donations, and PayPal automatically converts many major currencies. If you prefer to donate via bank transfer in another currency, please contact us at <a href="mailto:info@africadynamite.org" style="color:#0f5132;font-weight:600">info@africadynamite.org</a> and we'll arrange an alternative method.</div>
+        <div class="faq-question">Can I contribute in a currency other than USD? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer">The payment option shown on this website is subject to PayPal account, country and transaction eligibility. Currency conversion and available payment methods are determined by PayPal at checkout. Please do not send a payment if the checkout does not clearly confirm the transaction.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-question">Can I set up a monthly recurring donation? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">Yes! Monthly donations help us plan long-term and provide consistent support to children. You can set up recurring donations through PayPal, or contact us directly to arrange a monthly giving plan.</div>
+        <div class="faq-question">Can I make a recurring contribution? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer">If you wish to make recurring contributions, please check the available options on the support page and contact us before setting up a recurring payment. We will explain the current arrangements and how contributions are handled.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-question">Is my donation tax-deductible? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">As we are currently working toward formal charitable registration, we cannot yet provide tax receipts for deductions. Once our registration is complete, we will be able to issue tax receipts to eligible donors. Subscribe to our newsletter for updates on our registration status.</div>
+        <div class="faq-question">Are contributions tax-deductible? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer">ADO is an initiative group and is not yet formally registered as a charity or nonprofit organisation. Do not assume that a contribution is tax-deductible. ADO does not currently issue charitable tax receipts.</div>
       </div>
     </div>
 
     <div class="faq-category">
       <h3><i class="fas fa-graduation-cap"></i> Programs & Impact</h3>
       <div class="faq-item">
-        <div class="faq-question">What programs does ADO run? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">We focus on three main areas: (1) Foundational Learning — supporting literacy and numeracy programs; (2) Education in Emergencies — providing rapid educational support for children in conflict or crisis; (3) Learning Recovery — helping children return to school and catch up after disruptions. We also distribute books, provide school supplies, and offer teacher training.</div>
+        <div class="faq-question">What are ADO's education priorities? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer">ADO's current education priorities include foundational literacy and numeracy, education in emergencies, and learning recovery. These are programme priorities under development, not a claim that services are currently operating. Any activity will depend on resources, local partners, safeguarding readiness and appropriate approvals.</div>
       </div>
       <div class="faq-item">
         <div class="faq-question">How do you select children for support? <i class="fas fa-chevron-down"></i></div>
@@ -156,11 +172,11 @@
       </div>
       <div class="faq-item">
         <div class="faq-question">Can I sponsor a specific child? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">Yes! Our child sponsorship program allows you to support a specific child's education journey. Sponsors receive regular updates, photos, and progress reports. You can browse available children on our <a href="children.html" style="color:#0f5132;font-weight:600">Children page</a> and select a child to sponsor.</div>
+        <div class="faq-answer">ADO is not currently offering individual child sponsorship profiles. We are developing responsible ways to support education while protecting children's privacy and safety. Please contact us to discuss general education support.</div>
       </div>
       <div class="faq-item">
         <div class="faq-question">How many children has ADO helped so far? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">Since our founding in 2025, we've supported 43 children across 4 countries, partnered with 5 schools, and distributed over 342 books. We're growing rapidly and aim to reach more children across Africa.</div>
+        <div class="faq-answer">ADO is developing its education work and building the partnerships and resources needed to support children. We will publish verified activity and impact figures when they are available.</div>
       </div>
     </div>
 
@@ -168,15 +184,15 @@
       <h3><i class="fas fa-users"></i> Getting Involved</h3>
       <div class="faq-item">
         <div class="faq-question">Can I volunteer with ADO? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">Absolutely! We welcome volunteers with various skills — from teaching and program coordination to marketing, fundraising, and web design. Both on-ground volunteers in Africa and remote volunteers from the diaspora are needed. Visit our <a href="get-involved.html" style="color:#0f5132;font-weight:600">Get Involved page</a> to learn more.</div>
+        <div class="faq-answer">Absolutely! We welcome volunteers with various skills — from teaching and program coordination to marketing, fundraising, and web design. Both on-ground volunteers in Africa and remote volunteers from the diaspora are needed. Visit our <a href="get-involved.html" style="color:#2E7D32;font-weight:600">Get Involved page</a> to learn more.</div>
       </div>
       <div class="faq-item">
         <div class="faq-question">How can my school or organization partner with ADO? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">We're always looking for partnerships with schools, community organizations, businesses, and faith groups. Partnerships can include fundraising drives, book donations, volunteer programs, or awareness campaigns. Contact us at <a href="mailto:info@africadynamite.org" style="color:#0f5132;font-weight:600">info@africadynamite.org</a> to discuss partnership opportunities.</div>
+        <div class="faq-answer">ADO welcomes enquiries from schools, community organisations, businesses and civil-society groups interested in exploring possible collaboration. Any partnership or activity would need to be reviewed and agreed before it begins. Contact us at <a href="mailto:info@africadynamite.org" style="color:#2E7D32;font-weight:600">info@africadynamite.org</a> to discuss partnership opportunities.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-question">Can I donate books or supplies instead of money? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">Yes! We accept donations of new or gently-used educational materials, books, school supplies, and uniforms. We often recommend monetary donations which allow us to purchase materials locally and ensure items match specific needs. Contact us to discuss in-kind donations.</div>
+        <div class="faq-question">Can I offer books or supplies? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer">ADO cannot currently confirm that it can receive, store or distribute donated goods. Please contact us before purchasing or sending any items; do not ship materials unless ADO has confirmed a safe and practical arrangement in writing.</div>
       </div>
     </div>
 
@@ -184,15 +200,15 @@
       <h3><i class="fas fa-envelope"></i> Contact & Communication</h3>
       <div class="faq-item">
         <div class="faq-question">How can I contact ADO? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">You can reach us via email at <a href="mailto:info@africadynamite.org" style="color:#0f5132;font-weight:600">info@africadynamite.org</a> (we respond within 24–48 hours) or WhatsApp at <a href="https://wa.me/237676092268" style="color:#0f5132;font-weight:600">+237 676 092 268</a>. You can also use the contact form on our Contact page.</div>
+        <div class="faq-answer">You can reach us via email at <a href="mailto:info@africadynamite.org" style="color:#2E7D32;font-weight:600">info@africadynamite.org</a> . You can also use the contact form on our Contact page.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-question">How often will I receive updates about my donation? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">General donors receive quarterly updates via our newsletter featuring success stories, program updates, and financial summaries. Child sponsors receive more frequent updates (typically monthly) with specific information about their sponsored child's progress.</div>
+        <div class="faq-question">How often will I receive updates? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer">We are not currently promising a fixed update schedule or individual child sponsorship reports. We aim to share verified organisational and financial updates as our activities develop.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-question">How do I update my contact information or donation preferences? <i class="fas fa-chevron-down"></i></div>
-        <div class="faq-answer">Please email us at <a href="mailto:info@africadynamite.org" style="color:#0f5132;font-weight:600">info@africadynamite.org</a> with your updated information, or contact us via WhatsApp. We'll update our records promptly and confirm the changes with you.</div>
+        <div class="faq-question">How do I update my contact information? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer">Please email us at <a href="mailto:info@africadynamite.org" style="color:#2E7D32;font-weight:600">info@africadynamite.org</a> with your updated information.</div>
       </div>
     </div>
 
@@ -201,11 +217,11 @@
 
 <section class="faq-cta">
   <h2>Still Have Questions?</h2>
-  <p>We're here to help! Reach out to us directly and we'll get back to you within 24–48 hours.</p>
+  <p>We're here to help. Please contact us by email; response times may vary.</p>
   <div class="faq-cta-buttons">
     <a href="contact.html">Contact Us</a>
     <a href="mailto:info@africadynamite.org" class="secondary">Email Us</a>
-    <a href="https://wa.me/237676092268" target="_blank" class="secondary">WhatsApp</a>
+    
   </div>
 </section>
 
@@ -213,12 +229,12 @@
   <div class="footer-content">
     <div class="footer-section">
       <h3>Africa Dynamite Organisation</h3>
-      <p>A community-driven non-profit initiative working to ensure every African child has access to quality education.</p>
+      <p>A community-driven initiative working to ensure every African child has access to quality education.</p>
       <div class="social-links">
-        <a href="https://facebook.com/africadynamiteorganisation" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-        <a href="https://twitter.com/africadynamite" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-        <a href="https://instagram.com/africadynamiteorganisation" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-        <a href="https://linkedin.com/company/africa-dynamite-organisation" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://facebook.com/africadynamiteorganisation" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://twitter.com/africadynamite" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="https://instagram.com/africadynamiteorganisation" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://linkedin.com/company/africa-dynamite-organisation" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
       </div>
     </div>
     <div class="footer-section">
@@ -228,48 +244,35 @@
       <a href="what-we-do.html">What We Do</a>
       <a href="children.html">Children</a>
       <a href="get-involved.html">Get Involved</a>
+          <a href="team.html">Our Team</a>
+      <a href="partnerships.html">Partnerships</a>
+      <a href="opportunities.html">Opportunities</a>
+      <a href="transparency.html">Transparency</a>
     </div>
     <div class="footer-section">
       <h3>Contact Us</h3>
       <p><i class="fas fa-envelope"></i> <a href="mailto:info@africadynamite.org">info@africadynamite.org</a></p>
-      <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/237676092268" target="_blank">WhatsApp Us</a></p>
       <p><i class="fas fa-globe"></i> Operating across Africa and the diaspora</p>
-      <p><i class="fas fa-clock"></i> Response time: 24–48 hours</p>
+      <p><i class="fas fa-clock"></i> Please allow time for a response</p>
     </div>
     <div class="footer-section">
       <h3>Support Our Mission</h3>
-      <p>Your contribution helps provide education, supplies, and hope to children across Africa.</p>
-      <a href="support.html" style="display:inline-block;margin-top:12px;padding:11px 22px;background:#ffc107;color:#000;border-radius:8px;font-weight:700">❤️ Support Now</a>
+      <p>Your contribution can help ADO develop education support activities, subject to confirmed needs and available resources.</p>
+      <a href="support.html" style="display:inline-block;margin-top:12px;padding:11px 22px;background:#FFD700;color:#000;border-radius:8px;font-weight:700">❤️ Support Now</a>
     </div>
   </div>
   <div class="footer-bottom">
-    <p>© 2025 Africa Dynamite Organisation (ADO). All rights reserved. | Community-driven initiative working toward formal registration.</p>
+    <p>© 2026 Africa Dynamite Organisation (ADO). All rights reserved. | initiative group; not yet formally registered.</p>
     <p style="margin-top:8px"><a href="privacy.html">Privacy Policy</a> &nbsp;|&nbsp; <a href="contact.html">Contact</a> &nbsp;|&nbsp; <a href="faq.html">FAQ</a></p>
   </div>
+<div class="ado-policy-links" style="text-align:center;padding:14px 18px;background:#172c21;color:#eaf2eb"><a href="resources.html" style="color:#ffe17a">Research &amp; Resources</a> &nbsp;|&nbsp; <a href="transparency.html" style="color:#ffe17a">Transparency</a> &nbsp;|&nbsp; <a href="policies.html" style="color:#ffe17a">Safeguarding &amp; Policies</a></div>
 </footer>
 
 <div class="sticky-support">
-  <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
-    <input type="hidden" name="cmd" value="_xclick">
-    <input type="hidden" name="business" value="africadynamite1@gmail.com">
-    <input type="hidden" name="item_name" value="Donation to Africa Dynamite Organisation">
-    <input type="hidden" name="amount" value="10.00">
-    <input type="hidden" name="currency_code" value="USD">
-    <input type="hidden" name="no_shipping" value="1">
-    <input type="hidden" name="no_note" value="1">
-    <input type="hidden" name="return" value="https://africadynamite.org/thank-you.html">
-    <input type="hidden" name="cancel_return" value="https://africadynamite.org/support.html">
-    <button type="submit">❤️ Support ADO</button>
-  </form>
+  <div class="payment-notice"><p><strong>Online payments are temporarily unavailable.</strong> ADO is confirming an appropriate PayPal account and payment arrangement before accepting contributions online. Please contact <a href="mailto:info@africadynamite.org?subject=ADO%20support%20enquiry">info@africadynamite.org</a> to ask about current options. Do not send money through a personal friends-and-family transfer.</p></div>
 </div>
-<div class="sticky-whatsapp">
-  <a href="https://wa.me/237676092268" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-</div>
-
 <script>
-  document.getElementById('hamburgerBtn').addEventListener('click', function() {
-    document.getElementById('mainNav').classList.toggle('open');
-  });
+  (function(){var b=document.getElementById('hamburgerBtn'),m=document.getElementById('mainNav');if(!b||!m)return;function close(){m.classList.remove('open');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Open menu');}b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',String(o));b.setAttribute('aria-label',o?'Close menu':'Open menu');});m.addEventListener('click',function(e){if(e.target.closest('a'))close();});document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
   document.querySelectorAll('.faq-item').forEach(function(item) {
     item.addEventListener('click', function() {
       var answer = this.querySelector('.faq-answer');
