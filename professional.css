@@ -52,3 +52,20 @@ footer p,footer li{color:#dce8de}
  button,.btn,.button,.cta-button,.donate-button,.ado-button{max-width:100%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* ADO visual refresh: photographic page headers and consistent image treatment */
+.page-hero,.page-header{background-image:linear-gradient(115deg,rgba(16,55,34,.84),rgba(20,94,53,.70)),url("Image/ado-team-hero.jpg")!important;background-position:center 42%;background-size:cover;background-repeat:no-repeat;}
+.page-hero{min-height:250px;display:flex;align-items:center;}
+.page-hero .content-wrap,.page-hero .ado-container{position:relative;z-index:1;}
+.page-header{background-position:center 38%;background-size:cover;}
+img{display:block;}
+figure.ado-photo{margin:1.5rem 0;border-radius:18px;overflow:hidden;background:#f3f7f3;box-shadow:0 12px 30px rgba(22,55,37,.12)}
+figure.ado-photo img{width:100%;height:clamp(190px,30vw,360px);object-fit:cover;}
+figure.ado-photo figcaption{padding:.75rem 1rem;color:#637168;font-size:.88rem;}
+.ado-visual-band{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:2rem 0;}
+.ado-visual-band article{overflow:hidden;border:1px solid var(--ado-line);border-radius:16px;background:#fff;box-shadow:var(--ado-shadow)}
+.ado-visual-band img{width:100%;height:180px;object-fit:cover}
+.ado-visual-band div{padding:16px 18px}
+.ado-visual-band h3{margin:0 0 6px;color:var(--ado-green-dark)}
+.ado-visual-band p{margin:0;color:var(--ado-muted);font-size:.94rem}
+@media(max-width:700px){.ado-visual-band{grid-template-columns:1fr}.ado-visual-band img{height:210px}}
