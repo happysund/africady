@@ -181,22 +181,42 @@
   <meta property="og:description" content="Supporting access to quality education for children across Africa.">
   <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="professional.css">
+<style>
+@media (max-width: 900px) {
+  header { position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+  header .logo-wrapper { max-width: calc(100% - 64px); }
+  header .logo-wrapper img { max-width: 64px; height: auto; }
+  header .hamburger { display: flex; flex-direction: column; justify-content: center; gap: 5px; width: 44px; height: 44px; border: 0; background: transparent; cursor: pointer; }
+  header .hamburger span { display: block; width: 25px; height: 3px; border-radius: 3px; background: currentColor; }
+  header nav#mainNav { display: none; flex-basis: 100%; width: 100%; flex-direction: column; align-items: stretch; margin-top: 12px; }
+  header nav#mainNav.open { display: flex; }
+  header nav#mainNav a { display: block; padding: 12px 14px; }
+}
+@media (min-width: 901px) { header .hamburger { display: none; } }
+</style>
 </head>
 
 <body>
 
 <header>
-  <div class="logo-wrapper">
-    <span class="logo-text">AFRICA DYNAMITE<br>ORGANISATION (ADO)</span>
-  </div>
-  <nav>
+  <a href="index.html" class="logo-wrapper">
+    <img src="Image/logo.png" alt="Africa Dynamite Organisation Logo">
+    <div class="logo-text">AFRICA DYNAMITE ORGANISATION
+      <span>Igniting Minds, Transforming Africa</span>
+    </div>
+  </a>
+  <button class="hamburger" id="hamburgerBtn" type="button" aria-label="Open menu" aria-controls="mainNav" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <nav id="mainNav">
     <a href="index.html">Home</a>
     <a href="about.html">About Us</a>
     <a href="what-we-do.html">What We Do</a>
-    <a href="children.html">Child Safeguarding</a>
+    <a href="children.html">Children</a>
     <a href="get-involved.html">Get Involved</a>
     <a href="faq.html">FAQ</a>
     <a href="contact.html">Contact</a>
+    <a href="request-assistance.html">Request Assistance</a>
     <a href="support.html" class="support-btn">Support</a>
   </nav>
 </header>
@@ -382,6 +402,25 @@
 </form>
 </div>
 
+<script>
+(function () {
+  var button = document.getElementById('hamburgerBtn');
+  var menu = document.getElementById('mainNav');
+  if (!button || !menu) return;
+  button.addEventListener('click', function () {
+    var isOpen = menu.classList.toggle('open');
+    button.setAttribute('aria-expanded', String(isOpen));
+    button.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+  });
+  menu.addEventListener('click', function (event) {
+    if (event.target.closest('a')) {
+      menu.classList.remove('open');
+      button.setAttribute('aria-expanded', 'false');
+      button.setAttribute('aria-label', 'Open menu');
+    }
+  });
+})();
+</script>
 </body>
 </html>
 
