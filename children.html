@@ -29,12 +29,7 @@
     .hamburger span { display: block; width: 24px; height: 2px; background: #fff; margin: 5px 0; border-radius: 2px; transition: all .3s; }
     .hero { background: linear-gradient(rgba(0,0,0,0.65), rgba(15,81,50,0.75)), url("Image/out3.jpg") center/cover no-repeat; color: #fff; text-align: center; padding: 120px 30px; position: relative; }
     .hero h1 { font-size: 3.2rem; margin-bottom: 15px; font-weight: 700; text-shadow: 2px 4px 8px rgba(0,0,0,0.3); }
-    .hero p { font-size: 1.25rem; max-width: 700px; margin: 0 auto; font-weight: 300; text-shadow: 1px 2px 4px rgba(0,0,0,0.3); }
-    .impact-counter { background: linear-gradient(135deg, #2E7D32 0%, #1B5E20 100%); padding: 60px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; }
-    .counter-item { text-align: center; color: #fff; }
-    .counter-number { font-size: 3.5rem; font-weight: 700; color: #FFD700; display: block; margin-bottom: 10px; }
-    .counter-label { font-size: 1.1rem; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; }
-    section { max-width: 1300px; margin: auto; padding: 80px 40px; }
+    .hero p { font-size: 1.25rem; max-width: 700px; margin: 0 auto; font-weight: 300; text-shadow: 1px 2px 4px rgba(0,0,0,0.3); }section { max-width: 1300px; margin: auto; padding: 80px 40px; }
     h2 { color: #2E7D32; margin-bottom: 15px; font-size: 2.5rem; font-weight: 700; position: relative; display: inline-block; }
     h2::after { content: ''; position: absolute; bottom: -10px; left: 0; width: 60px; height: 4px; background: #FFD700; border-radius: 2px; }
     section > p { font-size: 1.1rem; line-height: 1.8; color: #555; margin-bottom: 20px; }
@@ -102,8 +97,8 @@
     .sticky-whatsapp a { display: flex; align-items: center; justify-content: center; width: 54px; height: 54px; background: #25D366; color: #fff; border-radius: 50%; font-size: 1.7rem; box-shadow: 0 8px 20px rgba(37,211,102,.4); transition: all .3s; text-decoration: none; }
     .sticky-whatsapp a:hover { background: #128C7E; transform: translateY(-3px); }
     @media(max-width:900px) { nav { display: none; } nav.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: #1B5E20; padding: 15px 20px; gap: 5px; box-shadow: 0 10px 20px rgba(0,0,0,.3); } nav.open a { padding: 12px 16px; } nav.open a.support-btn { margin-left: 0; margin-top: 5px; } .hamburger { display: block; } header { position: relative; padding: 14px 20px; } }
-    @media(max-width:768px) { .hero { padding: 80px 20px; } .hero h1 { font-size: 2rem; } .hero p { font-size: 1rem; } .impact-counter { grid-template-columns: repeat(2,1fr); gap: 25px; padding: 40px 20px; } .counter-number { font-size: 2.5rem; } h2 { font-size: 1.8rem; } section { padding: 60px 20px; } .children-grid { grid-template-columns: 1fr; } .transparency-grid { grid-template-columns: 1fr; } .cta-section { padding: 60px 20px; } .cta-buttons { flex-direction: column; align-items: center; } .cta-buttons a { width: 100%; max-width: 300px; text-align: center; } .newsletter-form { flex-direction: column; } .footer-content { grid-template-columns: 1fr; gap: 26px; } }
-    @media(max-width:480px) { .hero h1 { font-size: 1.7rem; } h2 { font-size: 1.5rem; } .impact-counter { grid-template-columns: 1fr; } }
+    @media(max-width:768px) { .hero { padding: 80px 20px; } .hero h1 { font-size: 2rem; } .hero p { font-size: 1rem; }h2 { font-size: 1.8rem; } section { padding: 60px 20px; } .children-grid { grid-template-columns: 1fr; } .transparency-grid { grid-template-columns: 1fr; } .cta-section { padding: 60px 20px; } .cta-buttons { flex-direction: column; align-items: center; } .cta-buttons a { width: 100%; max-width: 300px; text-align: center; } .newsletter-form { flex-direction: column; } .footer-content { grid-template-columns: 1fr; gap: 26px; } }
+    @media(max-width:480px) { .hero h1 { font-size: 1.7rem; } h2 { font-size: 1.5rem; }}
   </style>
 <link rel="stylesheet" href="professional.css">
   <meta property="og:type" content="website">
@@ -172,7 +167,7 @@
 
 <section class="cta-section">
   <h2>Every Child Deserves a Chance</h2>
-  <p>Your support can transform a child's life. Choose a child or support our general fund.</p>
+  <p>Your support can help ADO develop responsible education activities, subject to confirmed needs and available resources.</p>
   <div class="cta-buttons">
     <a href="contact.html">Contact Us</a>
     <a href="get-involved.html">How to Help</a>
@@ -267,36 +262,6 @@
     });
   }());
 
-  function animateCounter(el) {
-    var target = parseInt(el.getAttribute('data-target'));
-    var duration = 2000;
-    var step = target / (duration / 16);
-    var cur = 0;
-    var timer = setInterval(function() {
-      cur += step;
-      if (cur >= target) {
-        var suffix = (target === 43 || target === 4) ? '+' : (target === 95 ? '%' : '+');
-        el.textContent = target.toLocaleString() + suffix;
-        clearInterval(timer);
-      } else {
-        el.textContent = Math.floor(cur).toLocaleString();
-      }
-    }, 16);
-  }
-
-  var counterSection = document.querySelector('.impact-counter');
-  if (counterSection) {
-    var triggered = false;
-    var obs = new IntersectionObserver(function(entries) {
-      entries.forEach(function(e) {
-        if (e.isIntersecting && !triggered) {
-          triggered = true;
-          e.target.querySelectorAll('.counter-number').forEach(function(c) { animateCounter(c); });
-        }
-      });
-    }, { threshold: 0.3 });
-    obs.observe(counterSection);
-  }
 </script>
 
 <script>
