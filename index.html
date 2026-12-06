@@ -4,7 +4,8 @@
   <meta charset="UTF-8" />
   <title>Africa Dynamite Organisation | Igniting Minds, Transforming Africa</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Africa Dynamite Organisation (ADO) — empowering African children through education. Founded 2025." />
+  <meta name="description" content="Africa Dynamite Organisation is a community-led initiative working to advance access to quality education for children across Africa." />
+  <link rel="canonical" href="https://africadynamite.org/">
   <link rel="icon" type="image/png" href="Image/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,16 +14,16 @@
   <style>
     *{margin:0;padding:0;box-sizing:border-box}
     body{font-family:'Poppins',sans-serif;color:#2c3e50;line-height:1.7;overflow-x:hidden}
-    header{background:linear-gradient(135deg,#0f5132,#1a7a4f);color:#fff;padding:14px 40px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 15px rgba(0,0,0,.1);position:sticky;top:0;z-index:1000}
+    header{background:linear-gradient(135deg,#2E7D32,#1B5E20);color:#fff;padding:14px 40px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 15px rgba(0,0,0,.1);position:sticky;top:0;z-index:1000}
     .logo-wrapper{display:flex;align-items:center;gap:12px;text-decoration:none}
     .logo-wrapper img{height:50px;width:50px;object-fit:contain;border-radius:6px;background:#fff;padding:3px}
     .logo-text{font-weight:700;font-size:1.2rem;color:#fff;line-height:1.2}
-    .logo-text span{display:block;font-size:0.72rem;font-weight:400;color:#ffc107;letter-spacing:.8px;text-transform:uppercase}
+    .logo-text span{display:block;font-size:0.72rem;font-weight:400;color:#FFD700;letter-spacing:.8px;text-transform:uppercase}
     nav{display:flex;align-items:center;gap:4px}
     nav a{color:#fff;padding:9px 13px;text-decoration:none;font-weight:500;font-size:.88rem;border-radius:6px;transition:all .3s}
     nav a:hover{background:rgba(255,255,255,.15);transform:translateY(-2px)}
-    nav a.support-btn{background:#ffc107;color:#000;font-weight:700;margin-left:8px;box-shadow:0 4px 12px rgba(255,193,7,.3)}
-    nav a.support-btn:hover{background:#ffb300;transform:translateY(-2px)}
+    nav a.support-btn{background:#FFD700;color:#000;font-weight:700;margin-left:8px;box-shadow:0 4px 12px rgba(255,193,7,.3)}
+    nav a.support-btn:hover{background:#E6B800;transform:translateY(-2px)}
     .hamburger{display:none;background:none;border:none;cursor:pointer;padding:5px}
     .hamburger span{display:block;width:24px;height:2px;background:#fff;margin:5px 0;border-radius:2px;transition:all .3s}
     .hero{background:linear-gradient(rgba(15,81,50,.72),rgba(0,0,0,.55)),url("Image/ado-team-hero.jpg") center/cover no-repeat;color:#fff;text-align:center;padding:150px 30px;position:relative}
@@ -32,45 +33,45 @@
     .hero-buttons{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
     .hero-buttons a{display:inline-block;padding:16px 35px;font-weight:700;text-decoration:none;border-radius:8px;transition:all .3s;font-size:1.05rem}
     .hero-buttons a:first-child{background:transparent;color:#fff;border:2px solid #fff}
-    .hero-buttons a:first-child:hover{background:#fff;color:#0f5132;transform:translateY(-3px)}
-    .hero-buttons a:last-child{background:#ffc107;color:#000;box-shadow:0 6px 20px rgba(255,193,7,.4)}
-    .hero-buttons a:last-child:hover{background:#ffb300;transform:translateY(-3px)}
-    .impact-counter{background:linear-gradient(135deg,#0f5132,#1a7a4f);padding:60px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px}
+    .hero-buttons a:first-child:hover{background:#fff;color:#2E7D32;transform:translateY(-3px)}
+    .hero-buttons a:last-child{background:#FFD700;color:#000;box-shadow:0 6px 20px rgba(255,193,7,.4)}
+    .hero-buttons a:last-child:hover{background:#E6B800;transform:translateY(-3px)}
+    .impact-counter{background:linear-gradient(135deg,#2E7D32,#1B5E20);padding:60px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px}
     .counter-item{text-align:center;color:#fff}
-    .counter-number{font-size:3.5rem;font-weight:700;color:#ffc107;display:block;margin-bottom:10px}
+    .counter-number{font-size:3.5rem;font-weight:700;color:#FFD700;display:block;margin-bottom:10px}
     .counter-label{font-size:1rem;font-weight:500;text-transform:uppercase;letter-spacing:1px}
-    .donation-progress{background:linear-gradient(135deg,#0f5132,#1a7a4f);padding:60px 40px;text-align:center;color:#fff}
-    .donation-progress h2{color:#fff;display:inline-block;margin-bottom:30px}
-    .donation-progress h2::after{background:#ffc107;left:50%;transform:translateX(-50%)}
+    .support-progress{background:linear-gradient(135deg,#2E7D32,#1B5E20);padding:60px 40px;text-align:center;color:#fff}
+    .support-progress h2{color:#fff;display:inline-block;margin-bottom:30px}
+    .support-progress h2::after{background:#FFD700;left:50%;transform:translateX(-50%)}
     .progress-info{max-width:700px;margin:0 auto}
     .progress-stats{display:flex;justify-content:space-between;margin-bottom:15px;font-size:1.1rem;font-weight:600}
     .progress-bar-container{background:rgba(255,255,255,.2);height:36px;border-radius:20px;overflow:hidden;margin-bottom:20px}
-    .progress-bar-fill{background:linear-gradient(90deg,#ffc107,#ffb300);height:100%;border-radius:20px;display:flex;align-items:center;justify-content:flex-end;padding-right:14px;font-weight:700;color:#000;font-size:.9rem}
+    .progress-bar-fill{background:linear-gradient(90deg,#FFD700,#E6B800);height:100%;border-radius:20px;display:flex;align-items:center;justify-content:flex-end;padding-right:14px;font-weight:700;color:#000;font-size:.9rem}
     .progress-breakdown{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:20px 0}
     .breakdown-item{background:rgba(255,255,255,.12);padding:16px;border-radius:10px}
-    .breakdown-item .amount{font-size:1.4rem;font-weight:700;color:#ffc107;display:block}
+    .breakdown-item .amount{font-size:1.4rem;font-weight:700;color:#FFD700;display:block}
     .breakdown-item .label{font-size:.82rem;color:rgba(255,255,255,.85)}
-    .progress-cta{display:inline-block;padding:16px 40px;background:#ffc107;color:#000;font-weight:700;text-decoration:none;border-radius:8px;transition:all .3s;box-shadow:0 6px 20px rgba(255,193,7,.3);font-size:1.1rem;margin-top:10px}
-    .progress-cta:hover{background:#ffb300;transform:translateY(-3px)}
+    .progress-cta{display:inline-block;padding:16px 40px;background:#FFD700;color:#000;font-weight:700;text-decoration:none;border-radius:8px;transition:all .3s;box-shadow:0 6px 20px rgba(255,193,7,.3);font-size:1.1rem;margin-top:10px}
+    .progress-cta:hover{background:#E6B800;transform:translateY(-3px)}
     .section-wrap{padding:80px 40px;max-width:1200px;margin:auto}
-    h2{color:#0f5132;margin-bottom:25px;font-size:2.4rem;font-weight:700;position:relative;display:inline-block}
-    h2::after{content:'';position:absolute;bottom:-10px;left:0;width:60px;height:4px;background:#ffc107;border-radius:2px}
+    h2{color:#2E7D32;margin-bottom:25px;font-size:2.4rem;font-weight:700;position:relative;display:inline-block}
+    h2::after{content:'';position:absolute;bottom:-10px;left:0;width:60px;height:4px;background:#FFD700;border-radius:2px}
     .section-wrap > p,.section-wrap p{font-size:1.1rem;line-height:1.8;color:#555}
-    .crisis-box{background:linear-gradient(135deg,#1a7a4f,#0f5132);border-left:5px solid #ffc107;padding:40px;border-radius:10px;margin:40px 0}
+    .crisis-box{background:linear-gradient(135deg,#1B5E20,#2E7D32);border-left:5px solid #FFD700;padding:40px;border-radius:10px;margin:40px 0}
     .crisis-box p{color:#fff}
-    .crisis-box strong{color:#ffc107}
-    .reg-badge{display:inline-flex;align-items:center;gap:10px;background:rgba(255,193,7,.12);border:1px solid #ffc107;border-radius:30px;padding:10px 20px;margin-top:20px;font-size:.92rem;color:#2c3e50}
-    .reg-badge i{color:#ffc107}
+    .crisis-box strong{color:#FFD700}
+    .reg-badge{display:inline-flex;align-items:center;gap:10px;background:rgba(255,193,7,.12);border:1px solid #FFD700;border-radius:30px;padding:10px 20px;margin-top:20px;font-size:.92rem;color:#2c3e50}
+    .reg-badge i{color:#FFD700}
     .programs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;margin-top:50px}
     .card{padding:35px;border-radius:12px;background:#fff;box-shadow:0 5px 20px rgba(0,0,0,.08);transition:all .3s;position:relative;overflow:hidden}
-    .card::before{content:'';position:absolute;top:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,#0f5132,#ffc107)}
+    .card::before{content:'';position:absolute;top:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,#2E7D32,#FFD700)}
     .card:hover{transform:translateY(-8px);box-shadow:0 12px 30px rgba(0,0,0,.15)}
     .card-icon{font-size:2.4rem;margin-bottom:16px;display:block}
-    .card h3{color:#0f5132;font-size:1.3rem;margin-bottom:14px;font-weight:600}
+    .card h3{color:#2E7D32;font-size:1.3rem;margin-bottom:14px;font-weight:600}
     .card p{color:#666;font-size:1rem;margin:0}
-    .impact-section{background:linear-gradient(135deg,#0f5132,#1a7a4f);color:#fff;text-align:center;padding:80px 40px}
+    .impact-section{background:linear-gradient(135deg,#2E7D32,#1B5E20);color:#fff;text-align:center;padding:80px 40px}
     .impact-section h2{color:#fff}
-    .impact-section h2::after{background:#ffc107;left:50%;transform:translateX(-50%)}
+    .impact-section h2::after{background:#FFD700;left:50%;transform:translateX(-50%)}
     .impact-section p{color:rgba(255,255,255,.9);max-width:800px;margin:20px auto}
     .impact-section img{max-width:100%;border-radius:15px;margin-top:40px;box-shadow:0 10px 40px rgba(0,0,0,.3)}
     .testimonials-section{background:#f8f9fa;padding:80px 40px}
@@ -78,11 +79,11 @@
     .testimonials-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;margin-top:50px}
     .testimonial-card{background:#fff;padding:38px;border-radius:12px;box-shadow:0 5px 20px rgba(0,0,0,.08);transition:all .3s}
     .testimonial-card:hover{transform:translateY(-5px);box-shadow:0 12px 30px rgba(0,0,0,.14)}
-    .quote-mark{font-size:5rem;color:#ffc107;opacity:.22;font-family:Georgia,serif;line-height:.7;display:block;margin-bottom:14px}
+    .quote-mark{font-size:5rem;color:#FFD700;opacity:.22;font-family:Georgia,serif;line-height:.7;display:block;margin-bottom:14px}
     .testimonial-text{font-style:italic;color:#555;margin-bottom:24px;font-size:1rem;line-height:1.8}
     .testimonial-author{display:flex;align-items:center;gap:14px}
-    .author-avatar{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#0f5132,#1a7a4f);display:flex;align-items:center;justify-content:center;color:#ffc107;font-size:1.5rem;font-weight:700;flex-shrink:0}
-    .author-info h4{color:#0f5132;font-size:1rem;margin-bottom:2px;font-weight:600}
+    .author-avatar{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#2E7D32,#1B5E20);display:flex;align-items:center;justify-content:center;color:#FFD700;font-size:1.5rem;font-weight:700;flex-shrink:0}
+    .author-info h4{color:#2E7D32;font-size:1rem;margin-bottom:2px;font-weight:600}
     .author-info p{color:#888;font-size:.88rem;margin:0}
     .news-section{background:#fff;padding:80px 40px}
     .news-inner{max-width:1200px;margin:auto}
@@ -91,65 +92,77 @@
     .news-card:hover{transform:translateY(-5px);box-shadow:0 12px 30px rgba(0,0,0,.15)}
     .news-card img{width:100%;height:200px;object-fit:cover}
     .news-card-content{padding:28px}
-    .news-date{color:#ffc107;font-size:.88rem;font-weight:600;margin-bottom:10px;display:flex;align-items:center;gap:8px}
-    .news-card h3{color:#0f5132;font-size:1.15rem;margin-bottom:10px;font-weight:600}
+    .news-date{color:#FFD700;font-size:.88rem;font-weight:600;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+    .news-card h3{color:#2E7D32;font-size:1.15rem;margin-bottom:10px;font-weight:600}
     .news-card p{color:#666;font-size:.95rem;line-height:1.7;margin:0}
     .partners-section{background:linear-gradient(135deg,#f8f9fa,#e9ecef);padding:80px 40px;text-align:center}
     .partners-inner{max-width:1200px;margin:auto}
     .partners-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:22px;margin-top:48px}
     .partner-item{background:#fff;padding:26px 18px;border-radius:12px;box-shadow:0 3px 15px rgba(0,0,0,.06);transition:all .3s;display:flex;flex-direction:column;align-items:center;min-height:120px;justify-content:center}
     .partner-item:hover{transform:translateY(-5px);box-shadow:0 8px 25px rgba(0,0,0,.12)}
-    .partner-logo{font-size:2.1rem;color:#0f5132;margin-bottom:10px}
-    .partner-name{color:#0f5132;font-weight:600;font-size:.9rem;text-align:center}
+    .partner-logo{font-size:2.1rem;color:#2E7D32;margin-bottom:10px}
+    .partner-name{color:#2E7D32;font-weight:600;font-size:.9rem;text-align:center}
     .transparency-section{background:#fff;padding:80px 40px}
     .transparency-inner{max-width:1200px;margin:auto}
     .transparency-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;margin-top:42px}
-    .transparency-card{background:linear-gradient(135deg,#f8f9fa,#f1f7f4);padding:32px;border-radius:12px;box-shadow:0 5px 20px rgba(0,0,0,.06);border-left:4px solid #0f5132}
-    .transparency-card h3{color:#0f5132;font-size:1.15rem;margin-bottom:12px;display:flex;align-items:center;gap:10px}
-    .transparency-card h3 i{color:#ffc107}
+    .transparency-card{background:linear-gradient(135deg,#f8f9fa,#f1f7f4);padding:32px;border-radius:12px;box-shadow:0 5px 20px rgba(0,0,0,.06);border-left:4px solid #2E7D32}
+    .transparency-card h3{color:#2E7D32;font-size:1.15rem;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+    .transparency-card h3 i{color:#FFD700}
     .transparency-card p{color:#666;font-size:.95rem;line-height:1.7;margin:0}
-    .cta-section{background:linear-gradient(135deg,#0f5132,#1a7a4f);color:#fff;text-align:center;padding:90px 40px;position:relative;overflow:hidden}
+    .cta-section{background:linear-gradient(135deg,#2E7D32,#1B5E20);color:#fff;text-align:center;padding:90px 40px;position:relative;overflow:hidden}
     .cta-section::before{content:'';position:absolute;top:-50%;right:-50%;width:200%;height:200%;background:radial-gradient(circle,rgba(255,255,255,.07) 0%,transparent 70%);animation:pulse 15s infinite}
     @keyframes pulse{0%,100%{transform:scale(1);opacity:.5}50%{transform:scale(1.1);opacity:.3}}
     .cta-section h2{color:#fff;font-size:2.7rem;margin-bottom:30px;position:relative;z-index:1}
-    .cta-section h2::after{background:#ffc107;left:50%;transform:translateX(-50%)}
+    .cta-section h2::after{background:#FFD700;left:50%;transform:translateX(-50%)}
     .cta-buttons{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1}
-    .cta-buttons a{display:inline-block;padding:15px 35px;font-weight:700;text-decoration:none;border-radius:8px;transition:all .3s;background:#ffc107;color:#000;box-shadow:0 6px 20px rgba(255,193,7,.3)}
-    .cta-buttons a:hover{background:#ffb300;transform:translateY(-3px)}
+    .cta-buttons a{display:inline-block;padding:15px 35px;font-weight:700;text-decoration:none;border-radius:8px;transition:all .3s;background:#FFD700;color:#000;box-shadow:0 6px 20px rgba(255,193,7,.3)}
+    .cta-buttons a:hover{background:#E6B800;transform:translateY(-3px)}
     .cta-buttons a.outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6);box-shadow:none}
     .cta-buttons a.outline:hover{background:rgba(255,255,255,.12)}
-    .newsletter{background:#ffc107;padding:60px 40px;text-align:center}
+    .newsletter{background:#FFD700;padding:60px 40px;text-align:center}
     .newsletter h2{color:#000;display:inline-block}
-    .newsletter h2::after{background:#0f5132;left:50%;transform:translateX(-50%)}
+    .newsletter h2::after{background:#2E7D32;left:50%;transform:translateX(-50%)}
     .newsletter>p{color:#000;font-size:1.05rem;margin:15px auto 28px;max-width:580px}
     .newsletter-form{max-width:540px;margin:0 auto;display:flex;gap:12px}
     .newsletter-form input{flex:1;padding:14px 18px;border:none;border-radius:8px;font-size:1rem;font-family:'Poppins',sans-serif}
-    .newsletter-form button{padding:14px 28px;background:#0f5132;color:#fff;border:none;border-radius:8px;font-weight:700;cursor:pointer;font-family:'Poppins',sans-serif;transition:all .3s;white-space:nowrap}
-    .newsletter-form button:hover{background:#1a7a4f;transform:translateY(-2px)}
+    .newsletter-form button{padding:14px 28px;background:#2E7D32;color:#fff;border:none;border-radius:8px;font-weight:700;cursor:pointer;font-family:'Poppins',sans-serif;transition:all .3s;white-space:nowrap}
+    .newsletter-form button:hover{background:#1B5E20;transform:translateY(-2px)}
     .newsletter-note{color:rgba(0,0,0,.6);font-size:.82rem;margin-top:12px}
-    .newsletter-note a{color:#0f5132}
+    .newsletter-note a{color:#2E7D32}
     footer{background:#111;color:#ccc;padding:60px 40px 30px}
     .footer-content{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:38px;max-width:1200px;margin:0 auto 40px}
-    .footer-section h3{color:#ffc107;margin-bottom:16px;font-size:1.1rem}
+    .footer-section h3{color:#FFD700;margin-bottom:16px;font-size:1.1rem}
     .footer-section p{font-size:.88rem;line-height:1.8;margin-bottom:10px}
     .footer-section a{color:#ccc;text-decoration:none;display:block;margin-bottom:7px;font-size:.88rem;transition:color .3s}
-    .footer-section a:hover{color:#ffc107}
+    .footer-section a:hover{color:#FFD700}
     .social-links{display:flex;gap:10px;margin-top:16px}
     .social-links a{width:36px;height:36px;background:#222;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;transition:all .3s;font-size:.85rem}
-    .social-links a:hover{background:#ffc107;color:#000;transform:translateY(-3px)}
+    .social-links a:hover{background:#FFD700;color:#000;transform:translateY(-3px)}
     .footer-bottom{text-align:center;padding-top:26px;border-top:1px solid #222;color:#777;font-size:.82rem}
     .footer-bottom a{color:#aaa;text-decoration:none}
-    .footer-bottom a:hover{color:#ffc107}
+    .footer-bottom a:hover{color:#FFD700}
     .sticky-support{position:fixed;right:25px;bottom:25px;z-index:9999}
-    .sticky-support button{background:linear-gradient(135deg,#ffc107,#ffb300);color:#000;border:none;padding:14px 22px;font-size:.95rem;font-weight:700;border-radius:50px;cursor:pointer;box-shadow:0 8px 20px rgba(255,193,7,.4);transition:all .3s;font-family:'Poppins',sans-serif}
+    .sticky-support button{background:linear-gradient(135deg,#FFD700,#E6B800);color:#000;border:none;padding:14px 22px;font-size:.95rem;font-weight:700;border-radius:50px;cursor:pointer;box-shadow:0 8px 20px rgba(255,193,7,.4);transition:all .3s;font-family:'Poppins',sans-serif}
     .sticky-support button:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(255,193,7,.5)}
     .sticky-whatsapp{position:fixed;left:25px;bottom:25px;z-index:9999}
     .sticky-whatsapp a{display:flex;align-items:center;justify-content:center;width:54px;height:54px;background:#25D366;color:#fff;border-radius:50%;font-size:1.7rem;box-shadow:0 8px 20px rgba(37,211,102,.4);transition:all .3s;text-decoration:none}
     .sticky-whatsapp a:hover{background:#128C7E;transform:translateY(-3px)}
-    @media(max-width:900px){nav{display:none}nav.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#0a3d21;padding:15px 20px;gap:5px;box-shadow:0 10px 20px rgba(0,0,0,.3)}nav.open a{padding:12px 16px}nav.open a.support-btn{margin-left:0;margin-top:5px}.hamburger{display:block}header{position:relative;padding:14px 20px}}
+    @media(max-width:900px){nav{display:none}nav.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#1B5E20;padding:15px 20px;gap:5px;box-shadow:0 10px 20px rgba(0,0,0,.3)}nav.open a{padding:12px 16px}nav.open a.support-btn{margin-left:0;margin-top:5px}.hamburger{display:block}header{position:relative;padding:14px 20px}}
     @media(max-width:768px){.hero{padding:90px 20px}.hero h1{font-size:2rem}.hero p{font-size:1rem}.hero-buttons{flex-direction:column;align-items:center}.hero-buttons a{width:100%;max-width:300px;text-align:center}.impact-counter{grid-template-columns:repeat(2,1fr);gap:25px;padding:40px 20px}.counter-number{font-size:2.5rem}h2{font-size:1.8rem}.section-wrap,.testimonials-section,.news-section,.partners-section,.transparency-section{padding:60px 20px}.testimonials-grid,.news-grid,.partners-grid,.transparency-grid,.programs{grid-template-columns:1fr}.progress-breakdown{grid-template-columns:repeat(2,1fr)}.cta-section h2{font-size:2rem}.cta-buttons{flex-direction:column;align-items:center}.cta-buttons a{width:100%;max-width:300px;text-align:center}.newsletter-form{flex-direction:column}.footer-content{grid-template-columns:1fr;gap:26px}}
     @media(max-width:480px){.hero h1{font-size:1.7rem}h2{font-size:1.5rem}.impact-counter{grid-template-columns:1fr}.progress-breakdown{grid-template-columns:1fr}}
   </style>
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Africa Dynamite Organisation">
+  <meta property="og:url" content="https://africadynamite.org/">
+  <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="professional.css">
+  <meta property="og:title" content="Africa Dynamite Organisation | Igniting Minds, Transforming Africa">
+  <meta property="og:description" content="Africa Dynamite Organisation is a community-led initiative working to advance access to quality education for children across Africa.">
+  <meta name="twitter:title" content="Africa Dynamite Organisation | Igniting Minds, Transforming Africa">
+  <meta name="twitter:description" content="Africa Dynamite Organisation is a community-led initiative working to advance access to quality education for children across Africa.">
+  <meta property="og:image" content="https://africadynamite.org/Image/logo.png">
+  <meta name="twitter:image" content="https://africadynamite.org/Image/logo.png">
 </head>
 <body>
 
@@ -160,18 +173,20 @@
       <span>Igniting Minds, Transforming Africa</span>
     </div>
   </a>
-  <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+  <button class="hamburger" id="hamburgerBtn" type="button" aria-label="Open menu" aria-controls="mainNav" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
   <nav id="mainNav">
     <a href="index.html">Home</a>
-    <a href="about.html">About Us</a>
-    <a href="what-we-do.html">What We Do</a>
-    <a href="children.html">Children</a>
+    <a href="about.html">About</a>
+    <a href="what-we-do.html">Our Work</a>
+    <a href="team.html">Our Team</a>
+    <a href="partnerships.html">Partners</a>
+    <a href="resources.html">Resources</a>
+    <a href="transparency.html">Transparency</a>
+    <a href="policies.html">Policies</a>
     <a href="get-involved.html">Get Involved</a>
-    <a href="faq.html">FAQ</a>
-    <a href="contact.html">Contact</a>
-    <a href="request-assistance.html" style="background:rgba(255,255,255,.2);font-weight:700">📋 Request Assistance</a>
+    <a href="request-assistance.html" class="assist-btn">Request Support</a>
     <a href="support.html" class="support-btn">❤️ Support</a>
   </nav>
 </header>
@@ -182,162 +197,115 @@
     <p>Africa Dynamite Organisation works to ensure every African child has access to quality education, safety, and opportunity — regardless of their circumstances.</p>
     <div class="hero-buttons">
       <a href="about.html">Discover Our Work</a>
-      <a href="support.html">❤️ Support a Child</a>
+      <a href="support.html">❤️ Support Education Access</a>
     </div>
   </div>
 </section>
 
-<div class="impact-counter">
-  <div class="counter-item">
-    <span class="counter-number" data-target="43">0</span>
-    <span class="counter-label">Children Supported</span>
-  </div>
-  <div class="counter-item">
-    <span class="counter-number" data-target="5">0</span>
-    <span class="counter-label">Partner Schools</span>
-  </div>
-  <div class="counter-item">
-    <span class="counter-number" data-target="4">0</span>
-    <span class="counter-label">Countries Reached</span>
-  </div>
-  <div class="counter-item">
-    <span class="counter-number" data-target="342">0</span>
-    <span class="counter-label">Books Distributed</span>
-  </div>
-</div>
+
 
 <div class="section-wrap">
   <h2>The Education Crisis in Africa</h2>
   <div class="crisis-box">
-    <p>Across Africa, more than <strong>46 million school-aged children</strong> are currently out of school. Barriers like poverty, conflict, gender discrimination, and lack of infrastructure deny millions the chance to learn and build a better future.</p>
+    <p>Across Africa, many children face barriers to education, including poverty, conflict, discrimination and limited access to safe learning environments. These barriers can interrupt learning and limit future opportunities.</p>
   </div>
   <h2 style="margin-top:50px">Who We Are</h2>
-  <p>Africa Dynamite Organisation (ADO) is a community-driven, non-profit initiative founded in 2025 by a team of committed individuals working across Africa and the African diaspora. We believe that education is the foundation for lasting change, and every child deserves the opportunity to learn, grow, and thrive.</p>
-  <br><p>Founded by a well-meaning and dedicated team, ADO operates with full transparency and is actively working toward formal nonprofit registration.</p>
-  <div class="reg-badge"><i class="fas fa-clock"></i> Formal nonprofit registration in progress — operating transparently as a community initiative since 2025</div>
+  <p>Africa Dynamite Organisation (ADO) is a community-driven education initiative established by a team of committed individuals working across Africa and the African diaspora. We believe that education is the foundation for lasting change, and every child deserves the opportunity to learn, grow, and thrive.</p>
+  <p>ADO is currently operating as an initiative group while not yet formally registered. We communicate our status clearly and do not claim registered-charity status.</p>
+  <div class="reg-badge"><i class="fas fa-clock"></i> Operating as an initiative group; not yet formally registered</div>
 </div>
 
 <div class="section-wrap" style="padding-top:0">
-  <h2>What We Do</h2>
+  <h2>Our Education Priorities</h2>
   <div class="programs">
-    <div class="card"><span class="card-icon">📘</span><h3>Foundational Learning</h3><p>Supporting literacy and numeracy programs to build strong educational foundations for children across Africa.</p></div>
-    <div class="card"><span class="card-icon">🚨</span><h3>Education in Emergencies</h3><p>Providing rapid educational support for children affected by conflict, displacement, and crisis situations.</p></div>
-    <div class="card"><span class="card-icon">🔄</span><h3>Learning Recovery</h3><p>Helping children return to school and catch up after prolonged disruptions to their education.</p></div>
+    <div class="card"><span class="card-icon">📘</span><h3>Foundational Learning</h3><p>Developing approaches that strengthen foundational literacy and numeracy, based on locally identified learning needs.</p></div>
+    <div class="card"><span class="card-icon">🚨</span><h3>Education in Emergencies</h3><p>Exploring responsible ways to support continuity of learning for children affected by conflict, displacement and other emergencies.</p></div>
+    <div class="card"><span class="card-icon">🔄</span><h3>Learning Recovery</h3><p>Prioritising learning recovery approaches that can help children reconnect with education and strengthen skills after disruption.</p></div>
   </div>
 </div>
 
-<section class="impact-section">
-  <h2>Our Impact</h2>
-  <p>Through community partnerships and dedicated support, we are helping children overcome barriers and access the education they deserve. Every contribution creates lasting change.</p>
-  <img src="Image/out3.jpg" alt="Children studying in a classroom supported by ADO">
-</section>
 
-<section class="testimonials-section">
-  <div class="testimonials-inner">
-    <h2>Stories of Hope &amp; Change</h2>
-    <p>Hear from the families and communities we have worked with.</p>
-    <div class="testimonials-grid">
-      <div class="testimonial-card">
-        <span class="quote-mark">"</span>
-        <p class="testimonial-text">Thanks to ADO's support, my daughter can now attend school with proper supplies and uniforms. She comes home excited about learning every day. This organisation has given our family hope for a brighter future.</p>
-        <div class="testimonial-author"><div class="author-avatar">A</div><div class="author-info"><h4>Amina K.</h4><p>Parent, Kenya</p></div></div>
-      </div>
-      <div class="testimonial-card">
-        <span class="quote-mark">"</span>
-        <p class="testimonial-text">The learning materials and support ADO provided have transformed our classroom. We now have the resources to give our students the quality education they deserve. The impact is remarkable.</p>
-        <div class="testimonial-author"><div class="author-avatar">J</div><div class="author-info"><h4>John M.</h4><p>Teacher, Ghana</p></div></div>
-      </div>
-      <div class="testimonial-card">
-        <span class="quote-mark">"</span>
-        <p class="testimonial-text">Before ADO came to our community, many children could not afford to go to school. Now we see them thriving, reading books, and dreaming big. This is the change we have been praying for.</p>
-        <div class="testimonial-author"><div class="author-avatar">G</div><div class="author-info"><h4>Grace N.</h4><p>Community Leader, Uganda</p></div></div>
-      </div>
-    </div>
-  </div>
-</section>
 
-<section class="news-section">
-  <div class="news-inner">
-    <h2>Our Story So Far</h2>
-    <p>Key milestones from our work since launching in early 2025.</p>
-    <div class="news-grid">
-      <div class="news-card"><img src="Image/out1.jpg" alt="Books distributed to rural schools"><div class="news-card-content"><div class="news-date"><i class="fas fa-calendar-alt"></i> March 2025</div><h3>342 Books Delivered to Rural Schools</h3><p>We distributed educational materials to 5 schools in remote areas, reaching over 300 students who previously had limited access to reading resources.</p></div></div>
-      <div class="news-card"><img src="Image/build.jpg" alt="Community school supported by ADO"><div class="news-card-content"><div class="news-date"><i class="fas fa-calendar-alt"></i> February 2025</div><h3>Community School Support Initiative Launched</h3><p>ADO identified children learning in severely under-resourced buildings and began providing basic supplies, uniforms, and enrollment assistance.</p></div></div>
-      <div class="news-card"><img src="Image/out2.jpg" alt="First children enrolled by ADO"><div class="news-card-content"><div class="news-date"><i class="fas fa-calendar-alt"></i> January 2025</div><h3>ADO Founded — First 43 Children Enrolled</h3><p>Through founding donor support, ADO enrolled its first 43 children into school, covering tuition, uniforms, and school supplies for the year.</p></div></div>
-    </div>
-  </div>
-</section>
 
-<section class="donation-progress">
-  <h2>Current Campaign: Supporting School Dropouts Across Africa</h2>
-  <div class="progress-info">
-    <div class="progress-stats"><span>$500 Raised</span><span>Goal: $10,000</span></div>
-    <div class="progress-bar-container"><div class="progress-bar-fill" style="width:5%">5%</div></div>
-    <div class="progress-breakdown">
-      <div class="breakdown-item"><span class="amount">$5</span><span class="label">= 3 exercise books</span></div>
-      <div class="breakdown-item"><span class="amount">$20</span><span class="label">= 1 school uniform</span></div>
-      <div class="breakdown-item"><span class="amount">$30</span><span class="label">= 1 month school fees</span></div>
-      <div class="breakdown-item"><span class="amount">$200</span><span class="label">= Full term for 1 child</span></div>
-    </div>
-    <p style="color:rgba(255,255,255,.85);margin-bottom:20px">Help us provide school supplies, uniforms, and fees for 270 children this school year!</p>
-    <a href="support.html" class="progress-cta">Contribute Now</a>
-  </div>
-</section>
 
-<section class="partners-section">
-  <div class="partners-inner">
-    <h2>Our Partners &amp; Supporters</h2>
-    <p style="color:#666;max-width:620px;margin:14px auto 0">We are grateful to the local organisations and community groups who share our vision for educational access across Africa.</p>
-    <div class="partners-grid">
-      <div class="partner-item"><div class="partner-logo"><i class="fas fa-school"></i></div><div class="partner-name">Sunrise Primary School</div></div>
-      <div class="partner-item"><div class="partner-logo"><i class="fas fa-book-reader"></i></div><div class="partner-name">Books for Africa</div></div>
-      <div class="partner-item"><div class="partner-logo"><i class="fas fa-users"></i></div><div class="partner-name">Local Youth Council</div></div>
-      <div class="partner-item"><div class="partner-logo"><i class="fas fa-building"></i></div><div class="partner-name">Unity Community Center</div></div>
-    </div>
-  </div>
-</section>
+
+
+
+
+
 
 <section class="transparency-section">
   <div class="transparency-inner">
     <h2>Our Commitment to Transparency</h2>
     <p>Building trust through accountability and clear communication is central to our mission.</p>
     <div class="transparency-grid">
-      <div class="transparency-card"><h3><i class="fas fa-file-invoice-dollar"></i> Financial Tracking</h3><p>All donations are tracked and we maintain detailed records of every contribution and how funds are used. Donors receive regular updates on expenditures.</p></div>
-      <div class="transparency-card"><h3><i class="fas fa-clipboard-check"></i> Registration Status</h3><p>ADO is operating as a community initiative and actively pursuing formal nonprofit registration. We follow ethical practices and communicate openly throughout this process.</p></div>
-      <div class="transparency-card"><h3><i class="fas fa-chart-line"></i> Impact Reports</h3><p>Supporters receive periodic updates on program activities, success stories, and exactly how their contributions are making a difference in children's lives.</p></div>
+      <div class="transparency-card"><h3><i class="fas fa-file-invoice-dollar"></i> Financial Tracking</h3><p>ADO aims to keep clear records of contributions and related expenditure and to share accurate updates as activities develop.</p></div>
+      <div class="transparency-card"><h3><i class="fas fa-clipboard-check"></i> Registration Status</h3><p>ADO currently operates as an initiative group and is not yet formally registered as a charity or nonprofit organisation.</p></div>
+      <div class="transparency-card"><h3><i class="fas fa-chart-line"></i> Impact Reports</h3><p>We aim to share verified updates on activities and the use of funds as our work develops.</p></div>
     </div>
   </div>
 </section>
 
+
+<section class="ado-content-section" style="padding:64px 24px;background:#f3f7f3">
+ <div style="max-width:1120px;margin:auto">
+  <p style="color:#E65100;font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.8rem">Progress with integrity</p>
+  <h2 style="color:#202a25;margin:8px 0 14px">Building the foundations for lasting educational support</h2>
+  <p style="max-width:760px">ADO is at an early stage of development. Rather than publish unverified beneficiary numbers or stories, we are focused on building responsible systems, listening to communities and developing partnerships that can support meaningful education work.</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:26px">
+   <article style="background:#fff;border:1px solid #e2e9e3;border-radius:16px;padding:22px"><h3>Community-led priorities</h3><p>Listen to children, families, educators and community organisations to understand local barriers to learning.</p></article>
+   <article style="background:#fff;border:1px solid #e2e9e3;border-radius:16px;padding:22px"><h3>Responsible preparation</h3><p>Develop safeguarding, referral, partnership and accountability practices before expanding activities.</p></article>
+   <article style="background:#fff;border:1px solid #e2e9e3;border-radius:16px;padding:22px"><h3>Verified progress</h3><p>Share programme updates and measurable results only when activities have taken place and evidence is available.</p></article>
+  </div>
+ </div>
+</section>
+<section class="ado-content-section" style="padding:64px 24px">
+ <div style="max-width:1120px;margin:auto">
+  <p style="color:#E65100;font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.8rem">How support is intended to help</p>
+  <h2 style="margin:8px 0 14px">Where contributions may go</h2>
+  <p style="max-width:760px">Subject to confirmed needs, available resources and applicable payment rules, support is intended to help ADO develop its education activities. Potential areas include:</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:24px">
+   <article style="border-left:4px solid #FFD700;padding:8px 18px"><h3>Learning materials</h3><p>Books, stationery and age-appropriate learning resources.</p></article>
+   <article style="border-left:4px solid #2E7D32;padding:8px 18px"><h3>Learning support</h3><p>Foundational literacy, numeracy and learning-recovery activities.</p></article>
+   <article style="border-left:4px solid #E65100;padding:8px 18px"><h3>Community outreach</h3><p>Listening to families and connecting with local education partners.</p></article>
+   <article style="border-left:4px solid #1A1A1A;padding:8px 18px"><h3>Safeguarding &amp; coordination</h3><p>Responsible referrals, child protection practices and essential programme coordination.</p></article>
+  </div>
+  <p style="margin-top:18px;font-size:.94rem">We do not claim that a particular contribution buys a fixed item or guarantees assistance. ADO is an initiative group and is not yet formally registered. Read our <a href="transparency.html">transparency commitments</a>.</p>
+ </div>
+</section>
+<section class="ado-content-section" style="padding:64px 24px;background:#fffaf0">
+ <div style="max-width:1120px;margin:auto">
+  <h2>How a request for support works</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin:24px 0">
+   <div><strong style="color:#2E7D32;font-size:1.2rem">01 · Submit</strong><p>Families, students or schools share relevant information through the request form.</p></div>
+   <div><strong style="color:#2E7D32;font-size:1.2rem">02 · Review</strong><p>ADO reviews the information and considers needs, safeguarding and available capacity.</p></div>
+   <div><strong style="color:#2E7D32;font-size:1.2rem">03 · Update</strong><p>Applicants are contacted if further information or a possible next step is available.</p></div>
+  </div>
+  <p>Submitting a request does not guarantee support. Please do not submit emergency or highly sensitive information through the online form.</p>
+  <a href="request-assistance.html" style="display:inline-block;background:#2E7D32;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700">Request Support</a>
+ </div>
+</section>
 <section class="cta-section">
   <h2>You Can Change a Child's Future Today</h2>
   <div class="cta-buttons">
     <a href="support.html">❤️ Support Online</a>
-    <a href="children.html">Sponsor a Child</a>
+    <a href="children.html">Child Safeguarding</a>
     <a href="get-involved.html" class="outline">Volunteer With Us</a>
   </div>
 </section>
 
-<section class="newsletter">
-  <h2>Stay Connected</h2>
-  <p>Subscribe to receive updates about our programs and ways to get involved. We send no more than 2 emails per month.</p>
-  <form class="newsletter-form" action="https://formspree.io/f/mnjryzrn" method="POST">
-    <input type="email" name="email" placeholder="Enter your email address" required>
-    <button type="submit">Subscribe</button>
-  </form>
-  <p class="newsletter-note">We respect your privacy. Unsubscribe anytime. | <a href="privacy.html">Privacy Policy</a></p>
-</section>
+<section class="newsletter"><h2>Stay Connected</h2><p>For verified updates about ADO's work and opportunities to get involved, please contact our team.</p><p><a class="newsletter-link" href="mailto:info@africadynamite.org?subject=ADO%20Updates">Email ADO</a></p></section>
 
 <footer>
   <div class="footer-content">
     <div class="footer-section">
       <h3>Africa Dynamite Organisation</h3>
-      <p>A community-driven non-profit initiative working to ensure every African child has access to quality education. Pursuing formal registration.</p>
+      <p>A community-driven education initiative. ADO is not yet formally registered as a charity or nonprofit organisation.</p>
       <div class="social-links">
-        <a href="https://facebook.com/africadynamiteorganisation" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-        <a href="https://twitter.com/africadynamite" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-        <a href="https://instagram.com/africadynamiteorganisation" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-        <a href="https://linkedin.com/company/africa-dynamite-organisation" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://facebook.com/africadynamiteorganisation" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://twitter.com/africadynamite" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="https://instagram.com/africadynamiteorganisation" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://linkedin.com/company/africa-dynamite-organisation" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
       </div>
     </div>
     <div class="footer-section">
@@ -348,48 +316,50 @@
       <a href="get-involved.html">Get Involved</a>
       <a href="blog.html">Blog</a>
       <a href="faq.html">FAQ</a>
+          <a href="team.html">Our Team</a>
+      <a href="partnerships.html">Partnerships</a>
+      <a href="opportunities.html">Opportunities</a>
+      <a href="transparency.html">Transparency</a>
     </div>
     <div class="footer-section">
       <h3>Contact Us</h3>
       <p><i class="fas fa-envelope"></i> <a href="mailto:info@africadynamite.org">info@africadynamite.org</a></p>
-      <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/237676092268" target="_blank">WhatsApp Us</a></p>
       <p><i class="fas fa-globe"></i> Operating across Africa and the diaspora</p>
-      <p><i class="fas fa-clock"></i> Response time: 24–48 hours</p>
+      <p><i class="fas fa-clock"></i> Please allow time for a response</p>
     </div>
     <div class="footer-section">
       <h3>Support Our Mission</h3>
-      <p>Your contribution helps provide education, supplies, and hope to children across Africa.</p>
-      <a href="support.html" style="display:inline-block;margin-top:12px;padding:11px 22px;background:#ffc107;color:#000;border-radius:8px;font-weight:700">❤️ Support Now</a>
+      <p>Your contribution can help ADO develop education support activities, subject to confirmed needs and available resources.</p>
+      <a href="support.html" style="display:inline-block;margin-top:12px;padding:11px 22px;background:#FFD700;color:#000;border-radius:8px;font-weight:700">❤️ Support Now</a>
     </div>
   </div>
   <div class="footer-bottom">
-    <p>© 2025 Africa Dynamite Organisation (ADO). All rights reserved. | Community-driven initiative working toward formal registration.</p>
+    <p>© 2026 Africa Dynamite Organisation (ADO). All rights reserved. | initiative group; not yet formally registered.</p>
     <p style="margin-top:8px"><a href="privacy.html">Privacy Policy</a> &nbsp;|&nbsp; <a href="contact.html">Contact</a> &nbsp;|&nbsp; <a href="faq.html">FAQ</a></p>
   </div>
 </footer>
 
 <div class="sticky-support">
-  <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
-    <input type="hidden" name="cmd" value="_xclick">
-    <input type="hidden" name="business" value="africadynamite1@gmail.com">
-    <input type="hidden" name="item_name" value="Donation to Africa Dynamite Organisation">
-    <input type="hidden" name="amount" value="10.00">
-    <input type="hidden" name="currency_code" value="USD">
-    <input type="hidden" name="no_shipping" value="1">
-    <input type="hidden" name="no_note" value="1">
-    <input type="hidden" name="return" value="https://africadynamite.org/thank-you.html">
-    <input type="hidden" name="cancel_return" value="https://africadynamite.org/support.html">
-    <button type="submit">❤️ Support ADO</button>
-  </form>
+  <div class="payment-notice"><p><strong>Online payments are temporarily unavailable.</strong> ADO is confirming an appropriate PayPal account and payment arrangement before accepting contributions online. Please contact <a href="mailto:info@africadynamite.org?subject=ADO%20support%20enquiry">info@africadynamite.org</a> to ask about current options. Do not send money through a personal friends-and-family transfer.</p></div>
 </div>
-<div class="sticky-whatsapp">
-  <a href="https://wa.me/237676092268" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-</div>
-
 <script>
-  document.getElementById('hamburgerBtn').addEventListener('click', function() {
-    document.getElementById('mainNav').classList.toggle('open');
-  });
+  (function () {
+    var button = document.getElementById('hamburgerBtn');
+    var menu = document.getElementById('mainNav');
+    if (!button || !menu) return;
+    button.addEventListener('click', function () {
+      var isOpen = menu.classList.toggle('open');
+      button.setAttribute('aria-expanded', String(isOpen));
+      button.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+    });
+    menu.addEventListener('click', function (event) {
+      if (event.target.closest('a')) {
+        menu.classList.remove('open');
+        button.setAttribute('aria-expanded', 'false');
+        button.setAttribute('aria-label', 'Open menu');
+      }
+    });
+  })();
 
   function animateCounter(el) {
     var target = parseInt(el.getAttribute('data-target'));
@@ -422,6 +392,10 @@
     }, { threshold: 0.3 });
     obs.observe(counterSection);
   }
+</script>
+
+<script>
+(function(){var b=document.getElementById('hamburgerBtn'),m=document.getElementById('mainNav');if(!b||!m)return;document.addEventListener('keydown',function(e){if(e.key==='Escape'){m.classList.remove('open');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Open menu');}});})();
 </script>
 </body>
 </html>
