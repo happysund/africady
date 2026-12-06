@@ -4,7 +4,8 @@
   <meta charset="UTF-8">
   <title>Children We Support | Africa Dynamite Organisation</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Meet the children supported by Africa Dynamite Organisation and help transform lives through education." />
+  <meta name="description" content="Learn how Africa Dynamite Organisation approaches child education support, privacy and safeguarding across Africa." />
+  <link rel="canonical" href="https://africadynamite.com/children.html">
   <link rel="icon" type="image/png" href="Image/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,96 +15,102 @@
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { font-family: 'Poppins', Arial, Helvetica, sans-serif; line-height: 1.7; color: #2c3e50; overflow-x: hidden; }
-    header { background: linear-gradient(135deg, #0f5132 0%, #1a7a4f 100%); color: #fff; padding: 14px 40px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 15px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+    header { background: linear-gradient(135deg, #2E7D32 0%, #1B5E20 100%); color: #fff; padding: 14px 40px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 15px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
     .logo-wrapper { display: flex; align-items: center; gap: 12px; text-decoration: none; }
     .logo-wrapper img { height: 50px; width: 50px; object-fit: contain; border-radius: 6px; background: #fff; padding: 3px; }
     .logo-text { font-weight: 700; font-size: 1.2rem; color: #fff; line-height: 1.2; }
-    .logo-text span { display: block; font-size: 0.72rem; font-weight: 400; color: #ffc107; letter-spacing: .8px; text-transform: uppercase; }
+    .logo-text span { display: block; font-size: 0.72rem; font-weight: 400; color: #FFD700; letter-spacing: .8px; text-transform: uppercase; }
     nav { display: flex; align-items: center; gap: 4px; }
     nav a { color: #fff; padding: 9px 13px; text-decoration: none; font-weight: 500; font-size: .88rem; border-radius: 6px; transition: all .3s; }
     nav a:hover { background: rgba(255,255,255,.15); transform: translateY(-2px); }
-    nav a.support-btn { background: #ffc107; color: #000; font-weight: 700; margin-left: 8px; box-shadow: 0 4px 12px rgba(255,193,7,.3); }
-    nav a.support-btn:hover { background: #ffb300; transform: translateY(-2px); }
+    nav a.support-btn { background: #FFD700; color: #000; font-weight: 700; margin-left: 8px; box-shadow: 0 4px 12px rgba(255,193,7,.3); }
+    nav a.support-btn:hover { background: #E6B800; transform: translateY(-2px); }
     .hamburger { display: none; background: none; border: none; cursor: pointer; padding: 5px; }
     .hamburger span { display: block; width: 24px; height: 2px; background: #fff; margin: 5px 0; border-radius: 2px; transition: all .3s; }
     .hero { background: linear-gradient(rgba(0,0,0,0.65), rgba(15,81,50,0.75)), url("Image/out3.jpg") center/cover no-repeat; color: #fff; text-align: center; padding: 120px 30px; position: relative; }
     .hero h1 { font-size: 3.2rem; margin-bottom: 15px; font-weight: 700; text-shadow: 2px 4px 8px rgba(0,0,0,0.3); }
-    .hero p { font-size: 1.25rem; max-width: 700px; margin: 0 auto; font-weight: 300; text-shadow: 1px 2px 4px rgba(0,0,0,0.3); }
-    .impact-counter { background: linear-gradient(135deg, #0f5132 0%, #1a7a4f 100%); padding: 60px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; }
-    .counter-item { text-align: center; color: #fff; }
-    .counter-number { font-size: 3.5rem; font-weight: 700; color: #ffc107; display: block; margin-bottom: 10px; }
-    .counter-label { font-size: 1.1rem; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; }
-    section { max-width: 1300px; margin: auto; padding: 80px 40px; }
-    h2 { color: #0f5132; margin-bottom: 15px; font-size: 2.5rem; font-weight: 700; position: relative; display: inline-block; }
-    h2::after { content: ''; position: absolute; bottom: -10px; left: 0; width: 60px; height: 4px; background: #ffc107; border-radius: 2px; }
+    .hero p { font-size: 1.25rem; max-width: 700px; margin: 0 auto; font-weight: 300; text-shadow: 1px 2px 4px rgba(0,0,0,0.3); }section { max-width: 1300px; margin: auto; padding: 80px 40px; }
+    h2 { color: #2E7D32; margin-bottom: 15px; font-size: 2.5rem; font-weight: 700; position: relative; display: inline-block; }
+    h2::after { content: ''; position: absolute; bottom: -10px; left: 0; width: 60px; height: 4px; background: #FFD700; border-radius: 2px; }
     section > p { font-size: 1.1rem; line-height: 1.8; color: #555; margin-bottom: 20px; }
     .children-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 35px; margin-top: 50px; }
     .child-card { border-radius: 15px; overflow: hidden; background: #fff; display: flex; flex-direction: column; box-shadow: 0 5px 20px rgba(0,0,0,0.08); transition: all 0.3s ease; }
     .child-card:hover { transform: translateY(-10px); box-shadow: 0 15px 40px rgba(0,0,0,0.15); }
-    .child-card img { width: 100%; height: 250px; object-fit: cover; border-bottom: 4px solid #ffc107; }
+    .child-card img { width: 100%; height: 250px; object-fit: cover; border-bottom: 4px solid #FFD700; }
     .child-content { padding: 25px; flex: 1; display: flex; flex-direction: column; }
-    .child-content h3 { color: #0f5132; font-size: 1.5rem; margin-bottom: 10px; font-weight: 600; }
+    .child-content h3 { color: #2E7D32; font-size: 1.5rem; margin-bottom: 10px; font-weight: 600; }
     .child-content p { color: #666; font-size: 1rem; line-height: 1.7; margin-bottom: 15px; }
-    .country { display: inline-block; font-weight: 600; color: #fff; background: linear-gradient(135deg, #0f5132, #1a7a4f); padding: 6px 15px; border-radius: 20px; font-size: 0.85rem; margin-bottom: 15px; text-transform: uppercase; }
+    .country { display: inline-block; font-weight: 600; color: #fff; background: linear-gradient(135deg, #2E7D32, #1B5E20); padding: 6px 15px; border-radius: 20px; font-size: 0.85rem; margin-bottom: 15px; text-transform: uppercase; }
     .success-badge { display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, #28a745, #20c997); color: #fff; padding: 8px 15px; border-radius: 25px; font-size: 0.9rem; font-weight: 600; margin-bottom: 15px; }
-    .urgent { background: linear-gradient(135deg, #fff9e6 0%, #fff3cd 100%); border-top: 4px solid #ffc107; border-bottom: 4px solid #ffc107; }
+    .urgent { background: linear-gradient(135deg, #fff9e6 0%, #fff3cd 100%); border-top: 4px solid #FFD700; border-bottom: 4px solid #FFD700; }
     .urgent-badge { display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, #dc3545, #c82333); color: #fff; padding: 8px 15px; border-radius: 25px; font-size: 0.9rem; font-weight: 600; margin-bottom: 15px; animation: pulse-badge 2s infinite; }
     @keyframes pulse-badge { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
     .progress-container { margin: 20px 0; }
     .progress { background: #e9ecef; border-radius: 25px; overflow: hidden; height: 22px; margin-bottom: 10px; box-shadow: inset 0 2px 4px rgba(0,0,0,0.1); }
-    .progress-bar { height: 100%; background: linear-gradient(90deg, #0f5132, #1a7a4f); display: flex; align-items: center; justify-content: flex-end; padding-right: 12px; color: #fff; font-weight: 600; font-size: 0.85rem; transition: width 1s ease; box-shadow: 0 2px 4px rgba(15,81,50,0.3); }
+    .progress-bar { height: 100%; background: linear-gradient(90deg, #2E7D32, #1B5E20); display: flex; align-items: center; justify-content: flex-end; padding-right: 12px; color: #fff; font-weight: 600; font-size: 0.85rem; transition: width 1s ease; box-shadow: 0 2px 4px rgba(15,81,50,0.3); }
     .amounts { font-size: 0.95rem; color: #555; font-weight: 500; }
-    .amounts strong { color: #0f5132; }
+    .amounts strong { color: #2E7D32; }
     .support-btn-card { margin-top: auto; }
-    .support-btn-card button { display: block; width: 100%; padding: 14px; background: linear-gradient(135deg, #ffc107, #ffb300); color: #000; font-weight: 600; border-radius: 8px; border: none; cursor: pointer; font-size: 1.05rem; transition: all 0.3s ease; font-family: 'Poppins', sans-serif; box-shadow: 0 4px 15px rgba(255,193,7,0.3); }
-    .support-btn-card button:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(255,193,7,0.4); background: linear-gradient(135deg, #ffb300, #ffa000); }
+    .support-btn-card button { display: block; width: 100%; padding: 14px; background: linear-gradient(135deg, #FFD700, #E6B800); color: #000; font-weight: 600; border-radius: 8px; border: none; cursor: pointer; font-size: 1.05rem; transition: all 0.3s ease; font-family: 'Poppins', sans-serif; box-shadow: 0 4px 15px rgba(255,193,7,0.3); }
+    .support-btn-card button:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(255,193,7,0.4); background: linear-gradient(135deg, #E6B800, #ffa000); }
     .success-section { background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); }
     .transparency { background: #fff; }
     .transparency-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
-    .transparency-card { background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 32px; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.06); border-left: 4px solid #0f5132; transition: transform 0.3s ease; }
+    .transparency-card { background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 32px; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.06); border-left: 4px solid #2E7D32; transition: transform 0.3s ease; }
     .transparency-card:hover { transform: translateY(-5px); }
-    .transparency-card h3 { color: #0f5132; font-size: 1.15rem; margin-bottom: 12px; display: flex; align-items: center; gap: 10px; }
-    .transparency-card h3 i { color: #ffc107; }
+    .transparency-card h3 { color: #2E7D32; font-size: 1.15rem; margin-bottom: 12px; display: flex; align-items: center; gap: 10px; }
+    .transparency-card h3 i { color: #FFD700; }
     .transparency-card p { color: #666; font-size: 1rem; line-height: 1.7; }
-    .cta-section { background: linear-gradient(135deg, #0f5132 0%, #1a7a4f 100%); color: #fff; text-align: center; padding: 80px 40px; }
+    .cta-section { background: linear-gradient(135deg, #2E7D32 0%, #1B5E20 100%); color: #fff; text-align: center; padding: 80px 40px; }
     .cta-section h2 { color: #fff; margin-bottom: 20px; }
-    .cta-section h2::after { background: #ffc107; left: 50%; transform: translateX(-50%); }
+    .cta-section h2::after { background: #FFD700; left: 50%; transform: translateX(-50%); }
     .cta-section p { color: #fff; font-size: 1.2rem; margin-bottom: 30px; }
     .cta-buttons { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-top: 30px; }
-    .cta-buttons a { padding: 16px 35px; background: #ffc107; color: #000; font-weight: 600; text-decoration: none; border-radius: 8px; transition: all 0.3s ease; box-shadow: 0 6px 20px rgba(255,193,7,0.3); }
-    .cta-buttons a:hover { background: #ffb300; transform: translateY(-3px); }
-    .newsletter { background: #ffc107; padding: 60px 40px; text-align: center; }
+    .cta-buttons a { padding: 16px 35px; background: #FFD700; color: #000; font-weight: 600; text-decoration: none; border-radius: 8px; transition: all 0.3s ease; box-shadow: 0 6px 20px rgba(255,193,7,0.3); }
+    .cta-buttons a:hover { background: #E6B800; transform: translateY(-3px); }
+    .newsletter { background: #FFD700; padding: 60px 40px; text-align: center; }
     .newsletter h2 { color: #000; display: inline-block; }
-    .newsletter h2::after { background: #0f5132; left: 50%; transform: translateX(-50%); }
+    .newsletter h2::after { background: #2E7D32; left: 50%; transform: translateX(-50%); }
     .newsletter > p { color: #000; font-size: 1.05rem; margin: 15px auto 28px; max-width: 580px; }
     .newsletter-form { max-width: 540px; margin: 0 auto; display: flex; gap: 12px; }
     .newsletter-form input { flex: 1; padding: 14px 18px; border: none; border-radius: 8px; font-size: 1rem; font-family: 'Poppins', sans-serif; }
-    .newsletter-form button { padding: 14px 28px; background: #0f5132; color: #fff; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; font-family: 'Poppins', sans-serif; transition: all .3s; white-space: nowrap; }
-    .newsletter-form button:hover { background: #1a7a4f; transform: translateY(-2px); }
+    .newsletter-form button { padding: 14px 28px; background: #2E7D32; color: #fff; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; font-family: 'Poppins', sans-serif; transition: all .3s; white-space: nowrap; }
+    .newsletter-form button:hover { background: #1B5E20; transform: translateY(-2px); }
     .newsletter-note { color: rgba(0,0,0,.6); font-size: .82rem; margin-top: 12px; }
-    .newsletter-note a { color: #0f5132; }
+    .newsletter-note a { color: #2E7D32; }
     footer { background: #111; color: #ccc; padding: 60px 40px 30px; }
     .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 38px; max-width: 1200px; margin: 0 auto 40px; }
-    .footer-section h3 { color: #ffc107; margin-bottom: 16px; font-size: 1.1rem; }
+    .footer-section h3 { color: #FFD700; margin-bottom: 16px; font-size: 1.1rem; }
     .footer-section p { font-size: .88rem; line-height: 1.8; margin-bottom: 10px; }
     .footer-section a { color: #ccc; text-decoration: none; display: block; margin-bottom: 7px; font-size: .88rem; transition: color .3s; }
-    .footer-section a:hover { color: #ffc107; }
+    .footer-section a:hover { color: #FFD700; }
     .social-links { display: flex; gap: 10px; margin-top: 16px; }
     .social-links a { width: 36px; height: 36px; background: #222; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; transition: all .3s; font-size: .85rem; }
-    .social-links a:hover { background: #ffc107; color: #000; transform: translateY(-3px); }
+    .social-links a:hover { background: #FFD700; color: #000; transform: translateY(-3px); }
     .footer-bottom { text-align: center; padding-top: 26px; border-top: 1px solid #222; color: #777; font-size: .82rem; }
     .footer-bottom a { color: #aaa; text-decoration: none; }
-    .footer-bottom a:hover { color: #ffc107; }
+    .footer-bottom a:hover { color: #FFD700; }
     .sticky-support { position: fixed; right: 25px; bottom: 25px; z-index: 9999; }
-    .sticky-support button { background: linear-gradient(135deg, #ffc107, #ffb300); color: #000; border: none; padding: 14px 22px; font-size: .95rem; font-weight: 700; border-radius: 50px; cursor: pointer; box-shadow: 0 8px 20px rgba(255,193,7,.4); transition: all .3s; font-family: 'Poppins', sans-serif; }
+    .sticky-support button { background: linear-gradient(135deg, #FFD700, #E6B800); color: #000; border: none; padding: 14px 22px; font-size: .95rem; font-weight: 700; border-radius: 50px; cursor: pointer; box-shadow: 0 8px 20px rgba(255,193,7,.4); transition: all .3s; font-family: 'Poppins', sans-serif; }
     .sticky-support button:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(255,193,7,.5); }
     .sticky-whatsapp { position: fixed; left: 25px; bottom: 25px; z-index: 9999; }
     .sticky-whatsapp a { display: flex; align-items: center; justify-content: center; width: 54px; height: 54px; background: #25D366; color: #fff; border-radius: 50%; font-size: 1.7rem; box-shadow: 0 8px 20px rgba(37,211,102,.4); transition: all .3s; text-decoration: none; }
     .sticky-whatsapp a:hover { background: #128C7E; transform: translateY(-3px); }
-    @media(max-width:900px) { nav { display: none; } nav.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: #0a3d21; padding: 15px 20px; gap: 5px; box-shadow: 0 10px 20px rgba(0,0,0,.3); } nav.open a { padding: 12px 16px; } nav.open a.support-btn { margin-left: 0; margin-top: 5px; } .hamburger { display: block; } header { position: relative; padding: 14px 20px; } }
-    @media(max-width:768px) { .hero { padding: 80px 20px; } .hero h1 { font-size: 2rem; } .hero p { font-size: 1rem; } .impact-counter { grid-template-columns: repeat(2,1fr); gap: 25px; padding: 40px 20px; } .counter-number { font-size: 2.5rem; } h2 { font-size: 1.8rem; } section { padding: 60px 20px; } .children-grid { grid-template-columns: 1fr; } .transparency-grid { grid-template-columns: 1fr; } .cta-section { padding: 60px 20px; } .cta-buttons { flex-direction: column; align-items: center; } .cta-buttons a { width: 100%; max-width: 300px; text-align: center; } .newsletter-form { flex-direction: column; } .footer-content { grid-template-columns: 1fr; gap: 26px; } }
-    @media(max-width:480px) { .hero h1 { font-size: 1.7rem; } h2 { font-size: 1.5rem; } .impact-counter { grid-template-columns: 1fr; } }
+    @media(max-width:900px) { nav { display: none; } nav.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: #1B5E20; padding: 15px 20px; gap: 5px; box-shadow: 0 10px 20px rgba(0,0,0,.3); } nav.open a { padding: 12px 16px; } nav.open a.support-btn { margin-left: 0; margin-top: 5px; } .hamburger { display: block; } header { position: relative; padding: 14px 20px; } }
+    @media(max-width:768px) { .hero { padding: 80px 20px; } .hero h1 { font-size: 2rem; } .hero p { font-size: 1rem; }h2 { font-size: 1.8rem; } section { padding: 60px 20px; } .children-grid { grid-template-columns: 1fr; } .transparency-grid { grid-template-columns: 1fr; } .cta-section { padding: 60px 20px; } .cta-buttons { flex-direction: column; align-items: center; } .cta-buttons a { width: 100%; max-width: 300px; text-align: center; } .newsletter-form { flex-direction: column; } .footer-content { grid-template-columns: 1fr; gap: 26px; } }
+    @media(max-width:480px) { .hero h1 { font-size: 1.7rem; } h2 { font-size: 1.5rem; }}
   </style>
+<link rel="stylesheet" href="professional.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Africa Dynamite Organisation">
+  <meta property="og:url" content="https://africadynamite.com/children.html">
+  <meta property="og:title" content="Children We Support | Africa Dynamite Organisation">
+  <meta property="og:description" content="Learn how Africa Dynamite Organisation approaches child education support, privacy and safeguarding across Africa.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Children We Support | Africa Dynamite Organisation">
+  <meta name="twitter:description" content="Learn how Africa Dynamite Organisation approaches child education support, privacy and safeguarding across Africa.">
+  <meta property="og:image" content="https://africadynamite.com/Image/logo.png">
+  <meta name="twitter:image" content="https://africadynamite.com/Image/logo.png">
 </head>
 
 <body>
@@ -115,17 +122,17 @@
       <span>Igniting Minds, Transforming Africa</span>
     </div>
   </a>
-  <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+  <button class="hamburger" id="hamburgerBtn" type="button" aria-label="Open menu" aria-controls="mainNav" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
   <nav id="mainNav">
     <a href="index.html">Home</a>
-    <a href="about.html">About Us</a>
-    <a href="what-we-do.html">What We Do</a>
-    <a href="children.html">Children</a>
+    <a href="about.html">About</a>
+    <a href="what-we-do.html">Our Work</a>
+    <a href="team.html">Our Team</a>
+    <a href="partnerships.html">Partners</a>
     <a href="get-involved.html">Get Involved</a>
-    <a href="faq.html">FAQ</a>
-    <a href="contact.html">Contact</a>
+    <a href="request-assistance.html" class="assist-btn">Request Support</a>
     <a href="support.html" class="support-btn">❤️ Support</a>
   </nav>
 </header>
@@ -136,170 +143,33 @@
     <p>Education changes lives – one child at a time.</p>
   </div>
 </section>
-
-<div class="impact-counter">
-  <div class="counter-item">
-    <span class="counter-number" data-target="43">0</span>
-    <span class="counter-label">Children Supported</span>
-  </div>
-  <div class="counter-item">
-    <span class="counter-number" data-target="41">0</span>
-    <span class="counter-label">Back in School</span>
-  </div>
-  <div class="counter-item">
-    <span class="counter-number" data-target="4">0</span>
-    <span class="counter-label">Countries Reached</span>
-  </div>
-  <div class="counter-item">
-    <span class="counter-number" data-target="95">0</span>
-    <span class="counter-label">Success Rate %</span>
-  </div>
-</div>
-
-<section class="success-section">
-  <h2>Success Stories: Children We Have Helped</h2>
-  <p>These children have returned to school and are thriving thanks to support from people like you.</p>
-
-  <div class="children-grid">
-    <div class="child-card">
-      <img src="images/cases/case1.jpg" alt="Portrait of Amara from Nigeria, smiling in her school uniform">
-      <div class="child-content">
-        <h3>Amara</h3>
-        <span class="country">🇳🇬 Nigeria</span>
-        <span class="success-badge">✓ Back in School</span>
-        <p>Amara was out of school for two years. With support, she received uniforms and school fee assistance. Today, she dreams of becoming a nurse.</p>
-      </div>
-    </div>
-
-    <div class="child-card">
-      <img src="images/cases/case2.jpg" alt="Portrait of Joseph from Kenya, holding his school books">
-      <div class="child-content">
-        <h3>Joseph</h3>
-        <span class="country">🇰🇪 Kenya</span>
-        <span class="success-badge">✓ Back in School</span>
-        <p>Displacement disrupted Joseph's education. Through our program, he received learning materials and is now top of his class in mathematics.</p>
-      </div>
-    </div>
-
-    <div class="child-card">
-      <img src="images/cases/case3.jpg" alt="Portrait of Amina from Somalia, studying at her desk">
-      <div class="child-content">
-        <h3>Amina</h3>
-        <span class="country">🇸🇴 Somalia</span>
-        <span class="success-badge">✓ Back in School</span>
-        <p>ADO provided Amina with a uniform and supplies. She has resumed school and wants to become a teacher to inspire others.</p>
-      </div>
-    </div>
+<section class="ado-content-section">
+  <div class="ado-container">
+    <p class="ado-eyebrow">CHILD SAFEGUARDING & EDUCATION ACCESS</p>
+    <h2>Supporting children with dignity and care</h2>
+    <p>ADO's goal is to help remove barriers that keep children from learning. We are building responsible ways to identify needs, assess requests and connect support to educational costs.</p>
+    <div class="ado-notice"><strong>Why there are no public child profiles here</strong><p>We do not publish identifiable stories, photographs, names or fundraising targets for individual children without a verified case record and appropriate informed consent. Protecting children comes before publicity.</p></div>
+    <h3>How to request assistance</h3>
+    <p>Parents, guardians, schools and trusted community representatives can contact ADO to ask about the assistance process. Requests are reviewed privately; submitting a request does not guarantee funding.</p>
+    <a class="ado-button" href="request-assistance.html">Read about requesting assistance</a>
+    <a class="ado-text-link" href="support.html">Support education access</a>
   </div>
 </section>
 
-<section class="urgent">
-  <h2>Urgent: Children Needing Education Support Now</h2>
-  <p>Your contribution can change their future. Help these children stay in school.</p>
-  <p style="background:rgba(255,193,7,0.15);border-left:4px solid #ffc107;padding:14px 18px;border-radius:8px;font-size:0.92rem;color:#555;margin-bottom:20px;">
-    <i class="fas fa-info-circle" style="color:#b8860b;margin-right:6px;"></i>
-    Payments are processed securely via PayPal. You may see our team's email address during checkout — this is normal as ADO completes its nonprofit registration.
-  </p>
-
-  <div class="children-grid">
-
-    <div class="child-card">
-      <img src="images/children/grace-malawi.jpg" alt="Portrait of Grace M. from Malawi">
-      <div class="child-content">
-        <h3>Grace M.</h3>
-        <span class="country">🇲🇼 Malawi</span>
-        <span class="urgent-badge">🔴 Urgent Support Needed</span>
-        <p>Grace is 12 and needs school fees and materials to return to class and pursue her dream of becoming a doctor.</p>
-        <div class="progress-container">
-          <div class="progress"><div class="progress-bar" style="width:40%">40%</div></div>
-          <div class="amounts"><strong>$120</strong> raised of <strong>$300</strong> needed</div>
-        </div>
-        <div class="support-btn-card">
-          <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
-            <input type="hidden" name="cmd" value="_xclick">
-            <input type="hidden" name="business" value="africadynamite1@gmail.com">
-            <input type="hidden" name="item_name" value="Donation for Grace M - Malawi">
-            <input type="hidden" name="amount" value="10.00">
-            <input type="hidden" name="currency_code" value="USD">
-            <input type="hidden" name="no_note" value="1">
-            <input type="hidden" name="return" value="https://africadynamite.org/thank-you.html">
-            <input type="hidden" name="cancel_return" value="https://africadynamite.org/children.html">
-            <button type="submit">💛 Support Grace</button>
-          </form>
-        </div>
-      </div>
-    </div>
-
-    <div class="child-card">
-      <img src="images/children/abdul-niger.jpg" alt="Portrait of Abdul S. from Niger">
-      <div class="child-content">
-        <h3>Abdul S.</h3>
-        <span class="country">🇳🇪 Niger</span>
-        <span class="urgent-badge">🔴 Urgent Support Needed</span>
-        <p>Abdul, 10, wants to become a teacher. With your support, he can return to school and continue his education.</p>
-        <div class="progress-container">
-          <div class="progress"><div class="progress-bar" style="width:55%">55%</div></div>
-          <div class="amounts"><strong>$220</strong> raised of <strong>$400</strong> needed</div>
-        </div>
-        <div class="support-btn-card">
-          <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
-            <input type="hidden" name="cmd" value="_xclick">
-            <input type="hidden" name="business" value="africadynamite1@gmail.com">
-            <input type="hidden" name="item_name" value="Donation for Abdul S - Niger">
-            <input type="hidden" name="amount" value="10.00">
-            <input type="hidden" name="currency_code" value="USD">
-            <input type="hidden" name="no_note" value="1">
-            <input type="hidden" name="return" value="https://africadynamite.org/thank-you.html">
-            <input type="hidden" name="cancel_return" value="https://africadynamite.org/children.html">
-            <button type="submit">💛 Support Abdul</button>
-          </form>
-        </div>
-      </div>
-    </div>
-
-    <div class="child-card">
-      <img src="images/children/lucy-tanzania.jpg" alt="Portrait of Lucy T. from Tanzania">
-      <div class="child-content">
-        <h3>Lucy T.</h3>
-        <span class="country">🇹🇿 Tanzania</span>
-        <span class="urgent-badge">🔴 Urgent Support Needed</span>
-        <p>Lucy, 9, walks 5km daily hoping for school. Support her dream of becoming a veterinarian.</p>
-        <div class="progress-container">
-          <div class="progress"><div class="progress-bar" style="width:25%">25%</div></div>
-          <div class="amounts"><strong>$75</strong> raised of <strong>$300</strong> needed</div>
-        </div>
-        <div class="support-btn-card">
-          <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
-            <input type="hidden" name="cmd" value="_xclick">
-            <input type="hidden" name="business" value="africadynamite1@gmail.com">
-            <input type="hidden" name="item_name" value="Donation for Lucy T - Tanzania">
-            <input type="hidden" name="amount" value="10.00">
-            <input type="hidden" name="currency_code" value="USD">
-            <input type="hidden" name="no_note" value="1">
-            <input type="hidden" name="return" value="https://africadynamite.org/thank-you.html">
-            <input type="hidden" name="cancel_return" value="https://africadynamite.org/children.html">
-            <button type="submit">💛 Support Lucy</button>
-          </form>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
 
 <section class="transparency">
   <h2>How Your Support Makes a Difference</h2>
-  <p>Every contribution directly impacts a child's education journey.</p>
+  <p>Contributions can help ADO develop responsible education support, subject to confirmed needs, available resources and safeguarding arrangements.</p>
   <div class="transparency-grid">
-    <div class="transparency-card"><h3><i class="fas fa-graduation-cap"></i> Direct Impact</h3><p>100% of child sponsorship goes directly to educational expenses including school fees, uniforms, books, and learning materials.</p></div>
-    <div class="transparency-card"><h3><i class="fas fa-chart-line"></i> Progress Tracking</h3><p>Sponsors receive regular updates on their child's academic progress, attendance records, and achievements throughout the school year.</p></div>
-    <div class="transparency-card"><h3><i class="fas fa-hands-helping"></i> Community Support</h3><p>Our local coordinators work directly with families and schools to ensure children receive comprehensive support beyond just funding.</p></div>
+    <div class="transparency-card"><h3><i class="fas fa-graduation-cap"></i> Direct Impact</h3><p>ADO does not currently offer individual child sponsorship. Any future programme costs and allocations will be explained clearly before funds are committed.</p></div>
+    <div class="transparency-card"><h3><i class="fas fa-chart-line"></i> Progress Tracking</h3><p>ADO does not currently publish individual child sponsorship profiles or promise individual progress reports. Our priority is to develop education support in a way that protects children's privacy, dignity and safety.</p></div>
+    <div class="transparency-card"><h3><i class="fas fa-hands-helping"></i> Community Support</h3><p>Where local partnerships and safeguarding arrangements are in place, community-based support can help address barriers to education. We will share confirmed programme details as they become available.</p></div>
   </div>
 </section>
 
 <section class="cta-section">
   <h2>Every Child Deserves a Chance</h2>
-  <p>Your support can transform a child's life. Choose a child or support our general fund.</p>
+  <p>Your support can help ADO develop responsible education activities, subject to confirmed needs and available resources.</p>
   <div class="cta-buttons">
     <a href="contact.html">Contact Us</a>
     <a href="get-involved.html">How to Help</a>
@@ -308,24 +178,20 @@
 
 <section class="newsletter">
   <h2>Stay Connected</h2>
-  <p>Subscribe to receive updates about the children we support and success stories. We send no more than 2 emails per month.</p>
-  <form class="newsletter-form" action="https://formspree.io/f/mnjryzrn" method="POST">
-    <input type="email" name="email" placeholder="Enter your email address" required>
-    <button type="submit">Subscribe</button>
-  </form>
-  <p class="newsletter-note">We respect your privacy. Unsubscribe anytime.</p>
-</section>
+  <p>For verified updates about ADO's work and opportunities to get involved, please contact our team.</p>
+  <p><a class="newsletter-link" href="mailto:info@africadynamite.org?subject=ADO%20Updates">Email ADO</a></p>
+ </section>
 
 <footer>
   <div class="footer-content">
     <div class="footer-section">
       <h3>Africa Dynamite Organisation</h3>
-      <p>A community-driven non-profit initiative working to ensure every African child has access to quality education. Pursuing formal registration in 2025.</p>
+      <p>A community-driven initiative working to ensure every African child has access to quality education. ADO is currently operating as an initiative group and is not yet formally registered as a charity or nonprofit organisation.</p>
       <div class="social-links">
-        <a href="https://facebook.com/africadynamiteorganisation" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-        <a href="https://twitter.com/africadynamite" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-        <a href="https://instagram.com/africadynamiteorganisation" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-        <a href="https://linkedin.com/company/africa-dynamite-organisation" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://facebook.com/africadynamiteorganisation" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://twitter.com/africadynamite" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="https://instagram.com/africadynamiteorganisation" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://linkedin.com/company/africa-dynamite-organisation" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
       </div>
     </div>
     <div class="footer-section">
@@ -335,79 +201,64 @@
       <a href="what-we-do.html">What We Do</a>
       <a href="get-involved.html">Get Involved</a>
       <a href="faq.html">FAQ</a>
+          <a href="team.html">Our Team</a>
+      <a href="partnerships.html">Partnerships</a>
+      <a href="opportunities.html">Opportunities</a>
+      <a href="transparency.html">Transparency</a>
+      <a href="resources.html">Research &amp; Resources</a>
+      <a href="policies.html">Safeguarding &amp; Policies</a>
     </div>
     <div class="footer-section">
       <h3>Contact Us</h3>
       <p><i class="fas fa-envelope"></i> <a href="mailto:info@africadynamite.org">info@africadynamite.org</a></p>
-      <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/237676092268" target="_blank">WhatsApp Us</a></p>
       <p><i class="fas fa-globe"></i> Operating across Africa and the diaspora</p>
-      <p><i class="fas fa-clock"></i> Response time: 24–48 hours</p>
+      <p><i class="fas fa-clock"></i> Please allow time for a response</p>
     </div>
     <div class="footer-section">
       <h3>Support Our Mission</h3>
-      <p>Your contribution helps provide education, supplies, and hope to children across Africa.</p>
-      <a href="support.html" style="display:inline-block;margin-top:12px;padding:11px 22px;background:#ffc107;color:#000;border-radius:8px;font-weight:700">❤️ Support Now</a>
+      <p>Your contribution can help ADO develop education support activities, subject to confirmed needs and available resources.</p>
+      <a href="support.html" style="display:inline-block;margin-top:12px;padding:11px 22px;background:#FFD700;color:#000;border-radius:8px;font-weight:700">❤️ Support Now</a>
     </div>
   </div>
   <div class="footer-bottom">
-    <p>© 2025 Africa Dynamite Organisation (ADO). All rights reserved. | Community-driven initiative working toward formal registration.</p>
+    <p>© 2026 Africa Dynamite Organisation (ADO). All rights reserved. | initiative group; not yet formally registered.</p>
     <p style="margin-top:8px"><a href="privacy.html">Privacy Policy</a> &nbsp;|&nbsp; <a href="contact.html">Contact</a> &nbsp;|&nbsp; <a href="faq.html">FAQ</a></p>
   </div>
 </footer>
 
 <div class="sticky-support">
-  <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
-    <input type="hidden" name="cmd" value="_xclick">
-    <input type="hidden" name="business" value="africadynamite1@gmail.com">
-    <input type="hidden" name="item_name" value="Donation to Africa Dynamite Organisation">
-    <input type="hidden" name="amount" value="10.00">
-    <input type="hidden" name="currency_code" value="USD">
-    <input type="hidden" name="no_shipping" value="1">
-    <input type="hidden" name="no_note" value="1">
-    <input type="hidden" name="return" value="https://africadynamite.org/thank-you.html">
-    <input type="hidden" name="cancel_return" value="https://africadynamite.org/support.html">
-    <button type="submit">❤️ Support ADO</button>
-  </form>
+  <div class="payment-notice"><p><strong>Online payments are temporarily unavailable.</strong> ADO is confirming an appropriate PayPal account and payment arrangement before accepting contributions online. Please contact <a href="mailto:info@africadynamite.org?subject=ADO%20support%20enquiry">info@africadynamite.org</a> to ask about current options. Do not send money through a personal friends-and-family transfer.</p></div>
 </div>
-<div class="sticky-whatsapp">
-  <a href="https://wa.me/237676092268" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-</div>
+<script>
+  (function () {
+    var menuButton = document.getElementById('hamburgerBtn');
+    var mainNav = document.getElementById('mainNav');
+    if (!menuButton || !mainNav) return;
+    menuButton.addEventListener('click', function () {
+      var isOpen = mainNav.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+    });
+    mainNav.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        mainNav.classList.remove('open');
+        menuButton.setAttribute('aria-expanded', 'false');
+        menuButton.setAttribute('aria-label', 'Open menu');
+      });
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') {
+        mainNav.classList.remove('open');
+        menuButton.setAttribute('aria-expanded', 'false');
+        menuButton.setAttribute('aria-label', 'Open menu');
+      }
+    });
+  }());
+
+</script>
 
 <script>
-  document.getElementById('hamburgerBtn').addEventListener('click', function() {
-    document.getElementById('mainNav').classList.toggle('open');
-  });
-
-  function animateCounter(el) {
-    var target = parseInt(el.getAttribute('data-target'));
-    var duration = 2000;
-    var step = target / (duration / 16);
-    var cur = 0;
-    var timer = setInterval(function() {
-      cur += step;
-      if (cur >= target) {
-        var suffix = (target === 43 || target === 4) ? '+' : (target === 95 ? '%' : '+');
-        el.textContent = target.toLocaleString() + suffix;
-        clearInterval(timer);
-      } else {
-        el.textContent = Math.floor(cur).toLocaleString();
-      }
-    }, 16);
-  }
-
-  var counterSection = document.querySelector('.impact-counter');
-  if (counterSection) {
-    var triggered = false;
-    var obs = new IntersectionObserver(function(entries) {
-      entries.forEach(function(e) {
-        if (e.isIntersecting && !triggered) {
-          triggered = true;
-          e.target.querySelectorAll('.counter-number').forEach(function(c) { animateCounter(c); });
-        }
-      });
-    }, { threshold: 0.3 });
-    obs.observe(counterSection);
-  }
+(function(){var b=document.getElementById('hamburgerBtn'),m=document.getElementById('mainNav');if(!b||!m)return;document.addEventListener('keydown',function(e){if(e.key==='Escape'){m.classList.remove('open');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Open menu');}});})();
 </script>
 </body>
 </html>
