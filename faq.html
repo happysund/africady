@@ -87,7 +87,7 @@
     <img src="Image/logo.png" alt="ADO Logo">
     <div class="logo-text">AFRICA DYNAMITE ORGANISATION<span>Igniting Minds, Transforming Africa</span></div>
   </a>
-  <button class="hamburger" id="hamburgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+  <button class="hamburger" id="hamburgerBtn" type="button" aria-label="Open menu" aria-controls="mainNav" aria-expanded="false"><span></span><span></span><span></span></button>
   <nav id="mainNav">
     <a href="index.html">Home</a>
     <a href="about.html">About Us</a>
@@ -96,6 +96,7 @@
     <a href="get-involved.html">Get Involved</a>
     <a href="faq.html">FAQ</a>
     <a href="contact.html">Contact</a>
+    <a href="request-assistance.html">Request Assistance</a>
     <a href="support.html" class="support-btn">❤️ Support</a>
   </nav>
 </header>
@@ -261,7 +262,7 @@
     <input type="hidden" name="cmd" value="_xclick">
     <input type="hidden" name="business" value="africadynamite1@gmail.com">
     <input type="hidden" name="item_name" value="Donation to Africa Dynamite Organisation">
-    <input type="hidden" name="amount" value="10.00">
+    <label class="donation-amount-label" for="ado-faq-donation-amount">Donation amount (USD)</label><input id="ado-faq-donation-amount" type="number" name="amount" min="1" step="0.01" value="10.00" required inputmode="decimal">
     <input type="hidden" name="currency_code" value="USD">
     <input type="hidden" name="no_shipping" value="1">
     <input type="hidden" name="no_note" value="1">
@@ -271,9 +272,7 @@
   </form>
 </div>
 <script>
-  document.getElementById('hamburgerBtn').addEventListener('click', function() {
-    document.getElementById('mainNav').classList.toggle('open');
-  });
+  (function(){var b=document.getElementById('hamburgerBtn'),m=document.getElementById('mainNav');if(!b||!m)return;b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',String(o));b.setAttribute('aria-label',o?'Close menu':'Open menu');});m.addEventListener('click',function(e){if(e.target.closest('a')){m.classList.remove('open');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Open menu');}});})();
   document.querySelectorAll('.faq-item').forEach(function(item) {
     item.addEventListener('click', function() {
       var answer = this.querySelector('.faq-answer');
