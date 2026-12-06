@@ -104,7 +104,7 @@
     <img src="Image/logo.png" alt="ADO Logo">
     <div class="logo-text">AFRICA DYNAMITE ORGANISATION<span>Igniting Minds, Transforming Africa</span></div>
   </a>
-  <button class="hamburger" id="hamburgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+  <button class="hamburger" id="hamburgerBtn" type="button" aria-label="Open menu" aria-controls="mainNav" aria-expanded="false"><span></span><span></span><span></span></button>
   <nav id="mainNav">
     <a href="index.html">Home</a>
     <a href="about.html">About Us</a>
@@ -186,9 +186,7 @@
   </form>
 </div>
 <script>
-  document.getElementById('hamburgerBtn').addEventListener('click', function() {
-    document.getElementById('mainNav').classList.toggle('open');
-  });
+  (function(){var b=document.getElementById('hamburgerBtn'),m=document.getElementById('mainNav');if(!b||!m)return;function close(){m.classList.remove('open');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Open menu');}b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',String(o));b.setAttribute('aria-label',o?'Close menu':'Open menu');});m.addEventListener('click',function(e){if(e.target.closest('a'))close();});document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
   const categoryBtns = document.querySelectorAll('.category-btn');
   categoryBtns.forEach(btn => {
     btn.addEventListener('click', function() {
