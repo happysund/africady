@@ -1,0 +1,54 @@
+/* Africa Dynamite Organisation — shared visual system */
+:root{--ado-green:#2E7D32;--ado-green-dark:#1B5E20;--ado-gold:#FFD700;--ado-orange:#E65100;--ado-ink:#202a25;--ado-muted:#637168;--ado-paper:#fffdf8;--ado-soft:#f3f7f3;--ado-line:#e2e9e3;--ado-radius:18px;--ado-shadow:0 14px 38px rgba(22,55,37,.09)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{color:var(--ado-ink);background:#fff;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.7;text-rendering:optimizeLegibility}
+img{max-width:100%;height:auto}
+a{color:var(--ado-green);text-underline-offset:3px}
+a:hover{color:var(--ado-orange)}
+h1,h2,h3,h4{color:var(--ado-ink);line-height:1.18;letter-spacing:-.025em}
+h1{font-size:clamp(2.25rem,5vw,4.2rem);font-weight:800}
+h2{font-size:clamp(1.75rem,3.4vw,2.7rem);font-weight:750}
+h3{font-size:1.3rem;font-weight:700}
+p,li{max-width:75ch}
+button,input,select,textarea{font:inherit}
+input,select,textarea{width:100%;padding:.85rem 1rem;border:1px solid #ccd8cf;border-radius:10px;background:#fff;color:var(--ado-ink)}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(33,107,69,.16);border-color:var(--ado-green)}
+button,.btn,.button,.cta-button,.donate-button,.ado-button{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.82rem 1.25rem;border:0;border-radius:999px;background:var(--ado-green);color:#fff!important;font-weight:700;text-decoration:none;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;cursor:pointer}
+button:hover,.btn:hover,.button:hover,.cta-button:hover,.donate-button:hover,.ado-button:hover{background:var(--ado-green-dark);transform:translateY(-1px);box-shadow:0 8px 20px rgba(23,75,51,.18)}
+.ado-container{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+.ado-narrow{max-width:780px}
+.ado-content-section{padding:clamp(3rem,7vw,5.5rem) 0}
+.ado-content-section:nth-of-type(even){background:var(--ado-soft)}
+.ado-eyebrow{margin:0 0 .85rem;color:var(--ado-orange);font-size:.76rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+.ado-notice{margin:1.5rem 0;padding:1.2rem 1.35rem;border:1px solid #eadcae;border-left:4px solid var(--ado-gold);border-radius:12px;background:#fffaf0}
+.ado-notice p:last-child{margin-bottom:0}
+.ado-text-link{display:inline-block;margin:.8rem 0 0 1rem;font-weight:700}
+.ado-content-section ul{padding-left:1.25rem}
+.ado-content-section li{margin:.35rem 0}
+section{scroll-margin-top:90px}
+header,nav{z-index:20}
+header{box-shadow:0 2px 16px rgba(20,50,32,.06)}
+nav a{font-weight:650;text-decoration:none}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--ado-gold);text-decoration-thickness:3px}
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.hero h1{max-width:900px}
+.hero p{font-size:clamp(1rem,1.6vw,1.18rem)}
+.card,.feature-card,.blog-card,.programme-card,.impact-card,.contact-card{border:1px solid var(--ado-line);border-radius:var(--ado-radius);background:#fff;box-shadow:var(--ado-shadow)}
+.card img,.feature-card img,.blog-card img{border-radius:var(--ado-radius) var(--ado-radius) 0 0}
+form{max-width:100%}
+label{display:block;margin:.75rem 0 .35rem;font-weight:650}
+input[type=checkbox],input[type=radio]{width:auto;margin-right:.45rem}
+iframe{max-width:100%;border:0;border-radius:14px}
+footer{background:#172c21;color:#eef5ef}
+footer a{color:#f7d66b}
+footer p,footer li{color:#dce8de}
+:focus-visible{outline:3px solid var(--ado-orange);outline-offset:3px}
+@media(max-width:760px){
+ .ado-container{width:min(100% - 28px,1120px)}
+ h1{font-size:clamp(2rem,10vw,3rem)}
+ nav{gap:.5rem;flex-wrap:wrap}
+ .ado-text-link{display:block;margin-left:0}
+ button,.btn,.button,.cta-button,.donate-button,.ado-button{max-width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
