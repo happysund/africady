@@ -178,7 +178,7 @@
           <input type="hidden" name="cmd" value="_xclick">
           <input type="hidden" name="business" value="africadynamite1@gmail.com">
           <input type="hidden" name="item_name" value="Donation to Africa Dynamite Organisation">
-          <input type="hidden" name="amount" value="10.00">
+          <label class="donation-amount-label" for="ado-donation-amount">Donation amount (USD)</label><input id="ado-donation-amount" type="number" name="amount" min="1" step="0.01" value="10.00" required inputmode="decimal">
           <input type="hidden" name="currency_code" value="USD">
           <input type="hidden" name="no_note" value="1">
           <input type="hidden" name="return" value="https://africadynamite.org/thank-you.html">
@@ -240,10 +240,7 @@
 <section class="newsletter">
   <h2>Stay Connected</h2>
   <p>Subscribe to receive impact stories, program updates, and ways to support our mission. We send no more than 2 emails per month.</p>
-  <form class="newsletter-form" action="https://formspree.io/f/mnjryzrn" method="POST">
-    <input type="email" name="email" placeholder="Enter your email address" required>
-    <button type="submit">Subscribe</button>
-  </form>
+  <div class="newsletter-form"><p>For verified updates about ADO's work, contact our team directly.</p><a class="btn-yellow" href="mailto:info@africadynamite.org?subject=ADO%20Updates">Email ADO</a></div>
   <p class="newsletter-note">We respect your privacy. Unsubscribe anytime.</p>
 </section>
 
@@ -292,7 +289,7 @@
     <input type="hidden" name="cmd" value="_xclick">
     <input type="hidden" name="business" value="africadynamite1@gmail.com">
     <input type="hidden" name="item_name" value="Donation to Africa Dynamite Organisation">
-    <input type="hidden" name="amount" value="10.00">
+    <label class="donation-amount-label" for="ado-donation-amount">Donation amount (USD)</label><input id="ado-donation-amount" type="number" name="amount" min="1" step="0.01" value="10.00" required inputmode="decimal">
     <input type="hidden" name="currency_code" value="USD">
     <input type="hidden" name="no_shipping" value="1">
     <input type="hidden" name="no_note" value="1">
