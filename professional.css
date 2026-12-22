@@ -82,3 +82,14 @@ figure.ado-photo figcaption{padding:.75rem 1rem;color:#637168;font-size:.88rem;}
 .hero-buttons a:first-child{background:#fff!important;color:#123d24!important;border:2px solid #fff}
 .hero-buttons a+a{background:var(--ado-gold,#f5c518)!important;color:#203426!important}
 @media(max-width:700px){.page-hero h1,.hero h1{font-size:clamp(1.8rem,8vw,2.4rem)!important;line-height:1.15}.page-hero p,.hero p{font-size:1rem!important}}
+
+/* Batch 2 header and polish 2026-12-22 */
+@media(max-width:760px){
+ header{padding:10px 16px!important}
+ .logo-wrapper img{height:40px!important;width:40px!important}
+ .logo-text{font-size:.95rem!important;line-height:1.15!important}
+ .logo-text span{font-size:.6rem!important;letter-spacing:.4px!important;white-space:nowrap}
+ section p{text-align:left!important}
+ .card,.feature-card,.contact-method,.programme-card{padding:1.4rem!important}
+}
+.ado-eyebrow{color:#b34700!important}
