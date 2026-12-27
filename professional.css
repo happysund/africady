@@ -54,7 +54,7 @@ footer p,footer li{color:#dce8de}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 
 /* ADO visual refresh: photographic page headers and consistent image treatment */
-.page-hero,.page-header,.hero{background-image:linear-gradient(115deg,rgba(16,55,34,.86),rgba(20,94,53,.68)),url("Image/ado-team-hero.jpg")!important;background-position:center 42%;background-size:cover;background-repeat:no-repeat;}
+.page-hero,.page-header,.hero{background-image:linear-gradient(115deg,rgba(16,55,34,.86),rgba(20,94,53,.68)),url("Image/ado-team-hero.svg")!important;background-position:center 42%;background-size:cover;background-repeat:no-repeat;}
 .page-hero{min-height:250px;display:flex;align-items:center;}
 .hero{min-height:clamp(420px,62vh,650px);display:flex;align-items:center;padding:clamp(3rem,8vw,6rem) max(24px,calc((100vw - 1120px)/2));}
 .hero-content{position:relative;z-index:1;max-width:760px;padding:clamp(1.5rem,4vw,3rem);border-radius:22px;background:rgba(15,45,28,.58);backdrop-filter:blur(3px);}
